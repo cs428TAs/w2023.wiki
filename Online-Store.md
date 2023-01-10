@@ -1,0 +1,2 @@
+I propose that we do an **online store** full stack website! 
+I've been meaning to learn Stripe better so we could use that for processing payments. I was also thinking React on the front end and maybe Express on the back end. We could do a different tech stack, I just would like to have more experience with online payments since they're so important for B2C businesses.
