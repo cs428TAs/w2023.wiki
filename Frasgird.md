@@ -1,7 +1,9 @@
-This is a project to prototype a science-fiction economics game. 
+This is a project to prototype a science-fiction economics game. Note that you have an entire website with game design notes to draw upon:
+
+http://frasgrid.com
+
+Yes, this is a legitimate project, though it's never gotten the votes to go forward in prior semesters. :-) 
 
 Proposed by Bruce Webster
 
-
 INTERESTED STUDENTS
-* Fred Bloom
