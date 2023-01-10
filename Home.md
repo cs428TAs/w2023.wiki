@@ -24,6 +24,6 @@ After the deadline for proposals are in, students will put their names on lists 
 ----|---------------------------------------------------|----------------------------
 0   | [[Sample Project]]                                | 1
 1   | [[Quoridor]]                                      | 1
-2   | [[Screensaver]]                                      | 2
-3   | [[Frasgird]]                                       | 2
+2   | [[Screensaver]]                                      | 1
+3   | [[Frasgird]]                                       | 0
 
