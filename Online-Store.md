@@ -6,3 +6,4 @@ Add your name below mine here if you're interested.
 List of Students Interested:
 
 * Brigham Andersen
+* Josh Mann (I would prefer something that's not JavaScript 😂. I have a little experience with Stripe, and a website that I've been meaning to make, so this could be some good experience!)
