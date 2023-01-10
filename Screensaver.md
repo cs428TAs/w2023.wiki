@@ -5,3 +5,4 @@ Write a simple cross-platform screensaver.  At present, my plan is to base it on
 # Interested?
 
 * Marcus Tracy
+* Fred Bloom
