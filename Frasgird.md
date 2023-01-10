@@ -4,3 +4,4 @@ Proposed by Bruce Webster
 
 
 INTERESTED STUDENTS
+* Fred Bloom
