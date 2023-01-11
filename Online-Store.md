@@ -5,5 +5,5 @@ Add your name below mine here if you're interested.
 
 List of Students Interested:
 
-* ~~Brigham Andersen (No longer in class. You're welcome to still do it though).
+* ~~Brigham Andersen~~ (No longer in class. You're welcome to still do it though).
 * Josh Mann (I would prefer something that's not JavaScript 😂. I have a little experience with Stripe, and a website that I've been meaning to make, so this could be some good experience!)
