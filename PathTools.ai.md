@@ -8,4 +8,5 @@ The AI is already built, but needs to be trained and perfected. The target marke
 proposed by Ryan Ogden
 
 # Interested
+Ryan Ogden
 
