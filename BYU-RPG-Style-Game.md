@@ -8,3 +8,4 @@ I'm thinking this would be done in 2-D with pixel art and backgrounds and stuff 
 
 # Interested
 Jake Edvenson
+Michael Norris
