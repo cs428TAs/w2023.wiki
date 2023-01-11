@@ -28,4 +28,5 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Frasgird]]                                       | 0
 4   | [[Online Store]]                                   | 2
 5   | [[BYU RPG Style Game]]                             | 1
-6   | [[Discord Wrapper]]                                | 1
+6   | [[Discord Wraapper]]                                | 1
+7   | [[Messaging App]]                                  | 1
