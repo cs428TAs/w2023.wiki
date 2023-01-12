@@ -8,3 +8,4 @@ For those interested in working on this app, we're looking for people with exper
 proposed by Ryan Ogden
 
 # Interested
+* Ammon Quackenbush
