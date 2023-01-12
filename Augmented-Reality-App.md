@@ -7,6 +7,7 @@ Technologies:
 -Java
 -OpenGL
 
-Proposed by Philip Richey (I have experience working with OpenGL and Java, and I'm sure most of us have done Android for 240 and 340)
+Proposed by Philip Richey
 
 INTERESTED:
+Philip Richey
