@@ -35,4 +35,4 @@ After the deadline for proposals are in, students will put their names on lists 
 11  | [[Augmented Reality App]]                         | 1
 12  | [[Song to Sheet Music Transcription App]]         | 1
 13  | [[Online Portfolio]]                              | 1
-14  | [[Schemer - Tool for Fiction writers]]            | 1
+14  | [[Schemer - A tool for Fiction writers]]            | 1
