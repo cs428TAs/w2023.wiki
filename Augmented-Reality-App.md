@@ -9,6 +9,6 @@ Technologies:
 
 Proposed by Philip Richey
 
-##INTERESTED:
+## INTERESTED:
 
 -Philip Richey
