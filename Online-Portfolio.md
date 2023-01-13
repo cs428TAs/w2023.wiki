@@ -6,3 +6,4 @@ If you are interested in web development, please feel free to vote for this proj
 Proposed by Angel Wheelwright.
 
 # Interested
+Emma Harrington
