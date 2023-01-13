@@ -34,3 +34,4 @@ A quick mockup for the visual learners in the audience.
 ## Interested:
 * Adam Ryan
 * Marcus Tracy
+* Emma Harrington
