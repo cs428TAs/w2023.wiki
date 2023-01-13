@@ -27,14 +27,14 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Screensaver]]                                   | 1
 3   | [[Frasgird]]                                      | 0
 4   | [[Online Store]]                                  | 1
-5   | [[BYU RPG Style Game]]                            | 1
+5   | [[BYU RPG Style Game]]                            | 3
 6   | [[Discord Wrapper]]                               | 1
 7   | [[Messaging App]]                                 | 1
 8   | [[r place]]                                       | 1
 10  | [[EchoLog]]: Audio Journaling App                 | 3
 11  | [[Augmented Reality App]]                         | 1
 12  | [[Song to Sheet Music Transcription App]]         | 1
-13  | [[Online Portfolio]]                              | 1
-14  | [[Schemer]]                                       | 2
+13  | [[Online Portfolio]]                              | 2
+14  | [[Schemer]]                                       | 3
 15  | [[Idea Engine]]                                   | 0
 16  | [[Unity Game]]                                    | 1
