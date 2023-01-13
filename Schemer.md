@@ -32,4 +32,5 @@ A quick mockup for the visual learners in the audience.
 
 
 ## Interested:
-Adam Ryan
+* Adam Ryan
+* Marcus Tracy
