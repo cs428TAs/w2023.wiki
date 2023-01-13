@@ -9,3 +9,4 @@ proposed by Ryan Ogden
 
 # Interested
 * Ammon Quackenbush
+* Megan Dahl
