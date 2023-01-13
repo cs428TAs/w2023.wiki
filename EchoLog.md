@@ -3,7 +3,7 @@ This is an audio journaling app that provides a way for people to record journal
 
 Please vote for this app to get it through!
 
-For those interested in working on this app, we're looking for people with experience in front-end app development (like Flutter or React Native). This is also a project for a Software Business class, so we will actually be creating a working app. Thanks!
+For those interested in working on this app, we're looking for people with experience in front-end app development (eg. Flutter). This is also a project for a Software Business class, so we will actually be creating a working app. Thanks!
 
 proposed by Ryan Ogden
 
