@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Discord Wrapper]]                               | 1
 7   | [[Messaging App]]                                 | 1
 8   | [[r place]]                                       | 1
-10  | [[Audio Journaling App]]                          | 3
+10  | [[EchoLog: Audio Journaling App]]                 | 3
 11  | [[Augmented Reality App]]                         | 1
 12  | [[Song to Sheet Music Transcription App]]         | 1
 13  | [[Online Portfolio]]                              | 1
