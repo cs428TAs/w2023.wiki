@@ -18,3 +18,4 @@ The idea is to make a video game version of this so you can play with others onl
 * Megan Dahl
 * Ammon Quackenbush (as long as someone else has game dev experience--I don't)
 * Caleb Hunt (love me some networking, and it could be a CLI program for all I care about graphics)
+* Emma Harrington
