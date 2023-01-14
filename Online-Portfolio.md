@@ -7,3 +7,4 @@ Proposed by Angel Wheelwright.
 
 # Interested
 Emma Harrington
+Hunter Hansen
