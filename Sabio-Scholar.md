@@ -11,6 +11,7 @@ Web application for students looking for scholarships. Would have a place for pe
 ## Interested Students
 * Hunter Hansen
 * Amadeus Petersen
+* Ammon Quackenbush
 
 Proposed by Hunter Hansen and Amadeus Petersen
 
