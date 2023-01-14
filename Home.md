@@ -42,3 +42,4 @@ After the deadline for proposals are in, students will put their names on lists 
 18  | [[Document Annotation and Linking]]               | 1
 19  | [[Movie App]]                                     | 3
 20  | [[Craft Tutorials]]                               | 1
+21  | [[Sabio Scholar]]                                 | 2
