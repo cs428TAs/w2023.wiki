@@ -6,4 +6,5 @@ One idea is to make a turn-based strategy game.  I imagine this would greatly si
 
 # Interested?
 Colby Weber
+
 Carolynn Chang
