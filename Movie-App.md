@@ -4,5 +4,7 @@ The app will allow users to follow friends and have a feed similar to twitter.
 
 ## Interested students
 Conner Hammond
+
 Dallin Huff
+
 Austin McKamey
