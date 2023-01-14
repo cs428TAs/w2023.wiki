@@ -41,3 +41,4 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Password Management Website]]                   | 1
 18  | [[Document Annotation and Linking]]               | 1
 19  | [[Movie App]]                                     | 3
+20  | [[Craft Tutorials]]                               | 1
