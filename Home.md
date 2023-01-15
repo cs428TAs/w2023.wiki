@@ -45,3 +45,4 @@ After the deadline for proposals are in, students will put their names on lists 
 21  | [[Sabio Scholar]]                                 | 3
 22  | [[Roguelike Songbuilder]]                         | 1
 23  | [[Cross Platform Playlist Sharing App]]           | 1
+24  | [[Subscription Management App]]                   | 1
