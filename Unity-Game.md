@@ -8,3 +8,5 @@ One idea is to make a turn-based strategy game.  I imagine this would greatly si
 Colby Weber
 
 Carolynn Chang
+
+Jacob Ballard
