@@ -5,3 +5,4 @@ Proposed by Jacob Ballard
 INTERESTED STUDENTS
 
 + Jacob Ballard
++ Angel Wheelwright
