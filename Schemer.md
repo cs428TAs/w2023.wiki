@@ -35,3 +35,4 @@ A quick mockup for the visual learners in the audience.
 * Adam Ryan
 * Marcus Tracy
 * Emma Harrington
+* Angel Wheelwright
