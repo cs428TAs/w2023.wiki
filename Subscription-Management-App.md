@@ -16,3 +16,4 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 # Interested
 * Toren Trauntvein
 * Ammon Quackenbush
+* Kurumi Asano
