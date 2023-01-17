@@ -23,3 +23,6 @@ I have never completely made a game, be it Unity, UE, etc. I have spent some tim
 - Economy (how fast your resources should scale, cost of units/upgrades)
 - Unit Design (how do they scale, what options, etc.)
 - Level Design (if we have time, maybe harder levels)
+
+Interested:
+* Ammon Quackenbush (as long as somebody else has experience or will do the work figuring out the game dev stuff. I have no experience with it. If someone else figures out the technologies we will use and how to use them and can teach me where to start I am interested in doing it)
