@@ -6,6 +6,6 @@ This project would be to create a vulnerable VM following Hack the Box requireme
 [https://help.hackthebox.com/en/articles/5307061-machine-submission-requirements](https://help.hackthebox.com/en/articles/5307061-machine-submission-requirements)
 
 # The Project
-We'd probably host a website on the VM with somesort of hackable vulnerability to get a foothold and then some combination of vulnerabilities on the VM allowing unauthorized root access
+We'd probably host a website on the VM with somesort of hackable vulnerability to get a foothold and then some combination of vulnerabilities on the VM allowing unauthorized root access. I've done something like this but smaller in IT&C 567 and it's pretty fun.
 
 # Interested?
