@@ -36,7 +36,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[Song to Sheet Music Transcription App]]         | 1
 13  | [[Online Portfolio]]                              | 5
 14  | [[Schemer]]                                       | 6
-15  | [[Idea Engine]]                                   | 0
+15  | [[Idea Engine]]                                   | 1
 16  | [[Unity Game]]                                    | 4
 16  | [[Password Management Website]]                   | 1
 18  | [[Document Annotation and Linking]]               | 1
