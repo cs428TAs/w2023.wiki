@@ -12,7 +12,7 @@ Let's make it!
 | :-------:  | :---------- | :-------------------- |
 | Networking | Simple HTTP probably wouldn't be enough since there needs to be a constant relay of information back to the client. | Sockets (TCP/UDP), HTTP, API |
 | Frontend   | How should it be displayed? The r/place was on a web browser, though I'm not sure if it was HTML or just a `<canvas>`. Since it's entirely grid-based, it could even be done entirely in the terminal. | [Electron](https://www.electronjs.org/), [Wails](https://wails.go), [Bubble tea](https://github.com/charmbracelet/bubbletea) |
-| Authentication | Should the even be any? Perhaps it should be locked per IP? | 
+| Authentication | Should there even be any? Perhaps it should be locked per IP? | 
 
 
 ## Personal Preference
