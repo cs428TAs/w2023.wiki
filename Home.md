@@ -50,3 +50,4 @@ After the deadline for proposals are in, students will put their names on lists 
 26  | [[OpenGL Basic Game Engine]]                      | 2
 27  | [[AI Game Agent]]                                 | 2
 28  | [[Procedural Generation Unity]]                   | 1
+29  | [[Hack The Box Vulnerable Machine]]               | 1
