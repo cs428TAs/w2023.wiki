@@ -6,3 +6,4 @@ We build a modular landing page that we can use to quickly bounce ideas off of p
 If you want to take and use this page on your own after this class is over, you can use it in tandem with social media ads. the PSL guys basically said if you can get 2% conversion from a social media platform to your page, it's a good idea. Anything above 5% is an awesome idea that people are interested in. In addition to that, you should see a 10-20% conversion rate on your call-to-action. 
 
 # interested?
+* Dallin Stevens
