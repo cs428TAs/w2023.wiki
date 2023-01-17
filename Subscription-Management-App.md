@@ -18,3 +18,4 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Ammon Quackenbush
 * Kurumi Asano
 * Kyungwoo Jo
+* Seungyeol Baek
