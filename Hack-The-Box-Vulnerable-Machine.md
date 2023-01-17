@@ -1,3 +1,5 @@
+![](https://www.hackthebox.com/storage/blog/vXWuTnykvkzPmxhJoPQAq4mSXCBufDZB.jpg)
+
 # Details
 This project would be to create a vulnerable VM following Hack the Box requirements. Hack the Box often gives rewards to machines submitted to them that meet their specifications.
 [https://www.hackthebox.com/blog/make-vulnerable-machine](https://www.hackthebox.com/blog/make-vulnerable-machine)
