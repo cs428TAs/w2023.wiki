@@ -38,3 +38,4 @@ A quick mockup for the visual learners in the audience.
 * Angel Wheelwright
 * Andrew Moss - i’ve wanted to do something like this for a while. Sounds fun!
 * Seungyeol Baek
+* Dallin Stevens
