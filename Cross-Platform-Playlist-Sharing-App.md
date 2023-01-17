@@ -26,3 +26,5 @@ I also will probably need to add your Spotify account as an approved account for
 Dallin Huff
 
 Ren Strauss
+
+Conner Hammond
