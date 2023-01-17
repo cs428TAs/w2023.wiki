@@ -11,3 +11,5 @@ Emma Harrington
 Hunter Hansen
 
 Ren Strauss
+
+Seungyeol Baek
