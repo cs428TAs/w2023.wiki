@@ -13,3 +13,5 @@ Hunter Hansen
 Ren Strauss
 
 Seungyeol Baek
+
+Dallin Stevens
