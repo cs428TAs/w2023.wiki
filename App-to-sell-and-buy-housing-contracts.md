@@ -4,5 +4,5 @@ Rembrand Paul Pardo
 
 # Interested
 
-*Emma Harrington
-*Dallin Stevens
+* Emma Harrington
+* Dallin Stevens
