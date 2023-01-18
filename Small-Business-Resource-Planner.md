@@ -3,4 +3,5 @@ Alternatively, we could pivot the idea and move towards a platform for buying, s
 
 
 # Interested?
-Hunter Hansen
+* Hunter Hansen
+* Dallin Stevens
