@@ -15,3 +15,5 @@ Ren Strauss
 Seungyeol Baek
 
 Dallin Stevens
+
+Todd Froisland
