@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Quoridor]]                                      | 5
 2   | [[Screensaver]]                                   | 1
 3   | [[Frasgird]]                                      | 0
-4   | [[Online Store]]                                  | 1
+4   | [[Online Store]]                                  | 2
 5   | [[BYU RPG Style Game]]                            | 6
 6   | [[Discord Wrapper]]                               | 2
 7   | [[Messaging App]]                                 | 1
@@ -38,14 +38,14 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Schemer]]                                       | 6
 15  | [[Idea Engine]]                                   | 2
 16  | [[Unity Game]]                                    | 4
-17  | [[Password Management Website]]                   | 1
+17  | [[Password Management Website]]                   | 2
 18  | [[Document Annotation and Linking]]               | 1
 19  | [[Movie App]]                                     | 3
 20  | [[Craft Tutorials]]                               | 1
 21  | [[Sabio Scholar]]                                 | 3
 22  | [[Roguelike Songbuilder]]                         | 2
 23  | [[Cross Platform Playlist Sharing App]]           | 2
-24  | [[Subscription Management App]]                   | 5
+24  | [[Subscription Management App]]                   | 6
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 2
 26  | [[OpenGL Basic Game Engine]]                      | 2
 27  | [[AI Game Agent]]                                 | 2
