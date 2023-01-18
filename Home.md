@@ -52,3 +52,4 @@ After the deadline for proposals are in, students will put their names on lists 
 28  | [[Procedural Generation Unity]]                   | 1
 29  | [[Hack The Box Vulnerable Machine]]               | 1
 30  | [[Productivity App]]                              | 1
+31  | [[Small Business Resource Management]]            | 3
