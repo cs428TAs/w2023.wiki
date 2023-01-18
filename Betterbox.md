@@ -8,3 +8,5 @@ Conner Hammond
 Dallin Huff
 
 Austin McKamey
+
+Lance Meurs
