@@ -2,4 +2,5 @@ An application that allows businesses to order snacks and drinks for their break
 
 Interested Students:
 
-Jacob Noorda
+* Jacob Noorda
+* Dallin Stevens
