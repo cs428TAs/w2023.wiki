@@ -47,7 +47,7 @@ After the deadline for proposals are in, students will put their names on lists 
 23  | [[Cross Platform Playlist Sharing App]]           | 2
 24  | [[Subscription Management App]]                   | 6
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 2
-26  | [[OpenGL Basic Game Engine]]                      | 2
+26  | [[OpenGL Basic Game Engine]]                      | 3
 27  | [[AI Game Agent]]                                 | 2
 28  | [[Procedural Generation Unity]]                   | 1
 29  | [[Hack The Box Vulnerable Machine]]               | 1
