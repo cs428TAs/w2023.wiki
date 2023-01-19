@@ -6,5 +6,4 @@ Alternatively, we could pivot the idea and move towards a platform for buying, s
 * Hunter Hansen
 * Dallin Stevens
 * Todd Froisland
-* Seungyeol Baek
 * Philip Richey
