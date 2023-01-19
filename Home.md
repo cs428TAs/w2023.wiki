@@ -54,3 +54,4 @@ After the deadline for proposals are in, students will put their names on lists 
 30  | [[Productivity App]]                              | 1
 31  | [[Small Business Resource Planner]]               | 4
 32  | [[Travel Itinerary App]]                          | 2
+32  | [[Simple NES Emulator]]                           | 1
