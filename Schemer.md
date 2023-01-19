@@ -40,3 +40,4 @@ A quick mockup for the visual learners in the audience.
 * Seungyeol Baek
 * Dallin Stevens
 * Ammon Quackenbush
+* Philip Richey
