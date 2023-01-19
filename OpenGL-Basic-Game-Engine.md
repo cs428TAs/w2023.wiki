@@ -6,3 +6,4 @@ The project would be to build a simple game engine in OpenGL that could then be 
 - John Stout
 - Cameron Clark
 - Philip Richey
+- Carolynn Chang
