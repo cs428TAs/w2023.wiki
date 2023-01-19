@@ -49,7 +49,7 @@ After the deadline for proposals are in, students will put their names on lists 
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 4
 26  | [[OpenGL Basic Game Engine]]                      | 5
 27  | [[AI Game Agent]]                                 | 3
-28  | [[Procedural Generation Unity]]                   | 1
+28  | [[Procedural Generation Unity]]                   | 2
 29  | [[Hack The Box Vulnerable Machine]]               | 2
 30  | [[Productivity App]]                              | 1
 31  | [[Small Business Resource Planner]]               | 4
