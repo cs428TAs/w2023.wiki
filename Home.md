@@ -37,7 +37,7 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Online Portfolio]]                              | 6
 14  | [[Schemer]]                                       | 7
 15  | [[Idea Engine]]                                   | 2
-16  | [[Unity Game]]                                    | 4
+16  | [[Unity Game]]                                    | 5
 17  | [[Password Management Website]]                   | 2
 18  | [[Document Annotation and Linking]]               | 1
 19  | [[Movie App]]                                     | 3
@@ -45,7 +45,7 @@ After the deadline for proposals are in, students will put their names on lists 
 21  | [[Sabio Scholar]]                                 | 3
 22  | [[Roguelike Songbuilder]]                         | 2
 23  | [[Cross Platform Playlist Sharing App]]           | 2
-24  | [[Subscription Management App]]                   | 6
+24  | [[Subscription Management App]]                   | 7
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 3
 26  | [[OpenGL Basic Game Engine]]                      | 5
 27  | [[AI Game Agent]]                                 | 2
