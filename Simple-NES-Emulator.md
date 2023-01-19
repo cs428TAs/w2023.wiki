@@ -16,5 +16,6 @@ As this has been done to death, documentation for the NES is very plentiful.
 - [nesdev Wiki](https://www.nesdev.org/wiki/Nesdev)
 - [General overview of NES Hardware](https://taywee.github.io/NerdyNights/nerdynights/nesarchitecture.html)
 
-# Backers
+# Interested?
+
 - Jake Hamzawi
