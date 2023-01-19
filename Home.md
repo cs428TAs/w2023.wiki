@@ -48,7 +48,7 @@ After the deadline for proposals are in, students will put their names on lists 
 24  | [[Subscription Management App]]                   | 8
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 3
 26  | [[OpenGL Basic Game Engine]]                      | 5
-27  | [[AI Game Agent]]                                 | 2
+27  | [[AI Game Agent]]                                 | 3
 28  | [[Procedural Generation Unity]]                   | 1
 29  | [[Hack The Box Vulnerable Machine]]               | 1
 30  | [[Productivity App]]                              | 1
