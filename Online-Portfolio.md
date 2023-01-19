@@ -10,6 +10,8 @@ Emma Harrington
 
 Hunter Hansen
 
+Kate Gammon
+
 Ren Strauss
 
 Seungyeol Baek
