@@ -15,6 +15,7 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 
 # Interested
 * Toren Trauntvein
+* Kate Gammon
 * Ammon Quackenbush
 * Kurumi Asano
 * Kyungwoo Jo
