@@ -23,18 +23,18 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 0   | [[Sample Project]]                                | 1
-1   | [[Quoridor]]                                      | 6
+1   | [[Quoridor]]                                      | 7
 2   | [[Screensaver]]                                   | 1
 3   | [[Frasgird]]                                      | 0
 4   | [[Online Store]]                                  | 2
 5   | [[BYU RPG Style Game]]                            | 7
 6   | [[Discord Wrapper]]                               | 2
 7   | [[Messaging App]]                                 | 1
-8   | [[r place]]                                       | 1
+8   | [[r place]]                                       | 2
 10  | [[EchoLog]]: Audio Journaling App                 | 3
 11  | [[Augmented Reality App]]                         | 1
 12  | [[Song to Sheet Music Transcription App]]         | 1
-13  | [[Online Portfolio]]                              | 7
+13  | [[Online Portfolio]]                              | 8
 14  | [[Schemer]]                                       | 7
 15  | [[Idea Engine]]                                   | 2
 16  | [[Unity Game]]                                    | 5
@@ -50,8 +50,8 @@ After the deadline for proposals are in, students will put their names on lists 
 26  | [[OpenGL Basic Game Engine]]                      | 5
 27  | [[AI Game Agent]]                                 | 3
 28  | [[Procedural Generation Unity]]                   | 1
-29  | [[Hack The Box Vulnerable Machine]]               | 1
+29  | [[Hack The Box Vulnerable Machine]]               | 2
 30  | [[Productivity App]]                              | 1
 31  | [[Small Business Resource Planner]]               | 4
 32  | [[Travel Itinerary App]]                          | 2
-32  | [[Simple NES Emulator]]                           | 1
+33  | [[Simple NES Emulator]]                           | 1
