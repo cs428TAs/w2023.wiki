@@ -5,3 +5,4 @@ The project would be to build a simple game engine in OpenGL that could then be 
 - Westen Masterson
 - John Stout
 - Cameron Clark
+- Philip Richey
