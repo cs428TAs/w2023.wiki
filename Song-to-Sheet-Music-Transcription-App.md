@@ -6,3 +6,4 @@ Proposed by Heather Schone
 
 ## Interested?
 * Ammon Quackenbush (I'm interested but I have no idea where to start with this but if other people do I might join)
+* Adam Ryan
