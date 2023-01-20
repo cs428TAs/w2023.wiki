@@ -20,3 +20,4 @@ As this has been done to death, documentation for the NES is very plentiful.
 
 - Jake Hamzawi
 - Westen Masterson
+- Jake Edvenson
