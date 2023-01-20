@@ -55,5 +55,5 @@ After the deadline for proposals are in, students will put their names on lists 
 31  | [[Small Business Resource Planner]]               | 4
 32  | [[Travel Itinerary App]]                          | 2
 33  | [[Simple NES Emulator]]                           | 2
-34  | [[Aardvark]]                                      | 1
+34  | [[Aardvark]]                                      | 2
 35  | [[Friend Queue]]                                  | 1
