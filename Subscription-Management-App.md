@@ -14,7 +14,7 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Push notifications from the back-end to the app when they need to be notified.
 
 # Interested
-* Toren Trauntvein
+* (proposed by) Toren Trauntvein
 * Kate Gammon
 * Ammon Quackenbush
 * Kurumi Asano
