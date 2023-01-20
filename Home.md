@@ -33,7 +33,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[r place]]                                       | 2
 10  | [[EchoLog]]: Audio Journaling App                 | 5
 11  | [[Augmented Reality App]]                         | 1
-12  | [[Song to Sheet Music Transcription App]]         | 1
+12  | [[Song to Sheet Music Transcription App]]         | 2
 13  | [[Online Portfolio]]                              | 8
 14  | [[Schemer]]                                       | 7
 15  | [[Idea Engine]]                                   | 2
