@@ -56,3 +56,4 @@ After the deadline for proposals are in, students will put their names on lists 
 32  | [[Travel Itinerary App]]                          | 2
 33  | [[Simple NES Emulator]]                           | 2
 34  | [[Aardvark]]                                      | 1
+35  | [[Friend Queue]]                                  | 1
