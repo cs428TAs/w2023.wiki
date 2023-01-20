@@ -12,3 +12,4 @@ proposed by Ryan Ogden
 * Megan Dahl
 * Todd Froisland
 * Justin McKeen
+* Adam Ryan
