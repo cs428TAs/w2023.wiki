@@ -22,3 +22,4 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Seungyeol Baek
 * Todd Froisland
 * Andrew Winsborrow
+* Jake Edvenson
