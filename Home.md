@@ -51,7 +51,7 @@ After the deadline for proposals are in, students will put their names on lists 
 27  | [[AI Game Agent]]                                 | 3
 28  | [[Procedural Generation Unity]]                   | 2
 29  | [[Hack The Box Vulnerable Machine]]               | 3
-30  | [[Productivity App]]                              | 1
+30  | [[Personal Planner App]]                          | 1
 31  | [[Small Business Resource Planner]]               | 4
 32  | [[Travel Itinerary App]]                          | 2
 33  | [[Simple NES Emulator]]                           | 4
