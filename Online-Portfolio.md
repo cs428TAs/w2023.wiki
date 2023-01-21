@@ -17,3 +17,5 @@ Seungyeol Baek
 Dallin Stevens
 
 Todd Froisland
+
+Toren Trauntvein
