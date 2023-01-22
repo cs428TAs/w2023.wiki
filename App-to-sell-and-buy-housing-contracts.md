@@ -7,3 +7,4 @@ Rembrand Paul Pardo
 * Emma Harrington
 * Dallin Stevens
 * Josh Mann - I suggest using Blazor Web Assembly with .NET MAUI, so it can be a website and native application 😄 I already know how to use these 
+* Ashtyn Taylor
