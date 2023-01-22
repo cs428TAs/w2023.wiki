@@ -10,5 +10,7 @@ Proposed by: Dallin Bowie
 
 Interested:
 Jonah Bateman
+
 Dallan Adamson
+
 Colby Lyman
