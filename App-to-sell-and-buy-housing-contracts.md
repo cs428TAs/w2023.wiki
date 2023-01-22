@@ -1,8 +1,8 @@
 I have tired selling my housing contract and I had so much trouble finding people. There are Facebook groups and I think there is a website but I think it would be fun to create an app to sell and buy contracts. I am open to use any technology that will get the job done. 
 
-Rembrand Paul Pardo
+Proposed by `Rembrand Paul Pardo`
 
-# Interested
+# Interested Students:
 
 * Emma Harrington
 * Dallin Stevens
