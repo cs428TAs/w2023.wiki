@@ -13,3 +13,4 @@ proposed by Ryan Ogden
 * Todd Froisland
 * Justin McKeen
 * Adam Ryan
+* Matthew George
