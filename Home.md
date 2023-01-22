@@ -45,7 +45,7 @@ After the deadline for proposals are in, students will put their names on lists 
 21  | [[Sabio Scholar]]                                 | 3
 22  | [[Roguelike Songbuilder]]                         | 2
 23  | [[Cross Platform Playlist Sharing App]]           | 2
-24  | [[Subscription Management App]]                   | 8
+24  | [[Subscription Management App]]                   | 9
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 5
 26  | [[OpenGL Basic Game Engine]]                      | 5
 27  | [[AI Game Agent]]                                 | 3
