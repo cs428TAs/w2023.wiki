@@ -23,3 +23,4 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Todd Froisland
 * Andrew Winsborrow
 * Jake Edvenson
+* Ashtyn Taylor
