@@ -6,3 +6,4 @@ Students Interested:
 * Ammon Quackenbush
 * Todd Froisland
 * Jared Canizales
+* Patrick Rape
