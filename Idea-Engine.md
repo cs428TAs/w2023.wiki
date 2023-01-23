@@ -8,3 +8,4 @@ If you want to take and use this page on your own after this class is over, you 
 # interested?
 * Dallin Stevens
 * Todd Froisland
+* Austin Reid
