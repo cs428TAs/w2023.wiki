@@ -29,9 +29,9 @@ Ren Strauss
 
 Conner Hammond
 
-Adam Gardner
-
 Jacob Christensen
+
+Adam Gardner
 
 Jared Canizales
 
