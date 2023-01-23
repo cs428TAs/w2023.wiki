@@ -17,3 +17,5 @@ Dallan Adamson
 Colby Lyman
 
 Jeremy Payne
+
+Jared Canizales
