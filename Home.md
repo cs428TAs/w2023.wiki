@@ -46,7 +46,7 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Roguelike Songbuilder]]                         | 3
 23  | [[Cross Platform Playlist Sharing App]]           | 6
 24  | [[Subscription Management App]]                   | 12
-25  | [[Unreal Engine Game with Networked Multiplayer]] | 7
+25  | [[Unreal Engine Game with Networked Multiplayer]] | 8
 26  | [[OpenGL Basic Game Engine]]                      | 5
 27  | [[AI Game Agent]]                                 | 3
 28  | [[Procedural Generation Unity]]                   | 3
