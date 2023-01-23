@@ -25,7 +25,7 @@ After the deadline for proposals are in, students will put their names on lists 
 0   | [[Sample Project]]                                | 1
 1   | [[Quoridor]]                                      | 10
 2   | [[Screensaver]]                                   | 1
-3   | [[Frasgird]]                                      | 0
+3   | [[Frasgird]]                                      | 1
 4   | [[Online Store]]                                  | 3
 5   | [[BYU RPG Style Game]]                            | 10
 6   | [[Discord Wrapper]]                               | 2
