@@ -4,3 +4,4 @@ Interested Students:
 
 * Jacob Noorda
 * Dallin Stevens
+* Kevin Hilton
