@@ -8,3 +8,4 @@ Alternatively, we could pivot the idea and move towards a platform for buying, s
 * Todd Froisland
 * Philip Richey
 * Rose McClure
+* Patrick Rape
