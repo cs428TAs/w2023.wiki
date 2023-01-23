@@ -22,3 +22,4 @@ The idea is to make a video game version of this so you can play with others onl
 * Helaman Lee
 * Jake Hamzawi
 * Jared Canizales
+* Nick McMurdie
