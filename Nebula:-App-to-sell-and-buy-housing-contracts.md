@@ -7,6 +7,7 @@ Proposed by `Rembrand Paul Pardo`
 
 # INTERESTED STUDENTS:
 
+* Rembrand Pardo
 * Emma Harrington
 * Dallin Stevens
 * Josh Mann - I already know how to use that technology
