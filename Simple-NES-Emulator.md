@@ -22,3 +22,4 @@ As this has been done to death, documentation for the NES is very plentiful.
 - Westen Masterson
 - Jake Edvenson
 - Jonah Bateman
+- Cameron Clark
