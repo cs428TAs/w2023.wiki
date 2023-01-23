@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 0   | [[Sample Project]]                                | 1
-1   | [[Quoridor]]                                      | 13
+1   | [[Quoridor]]                                      | 14
 2   | [[Screensaver]]                                   | 1
 3   | [[Frasgird]]                                      | 1
 4   | [[Online Store]]                                  | 3
