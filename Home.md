@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Schemer]]                                       | 13
 15  | [[Idea Engine]]                                   | 3
 16  | [[Unity Game]]                                    | 7
-17  | [[Password Management Website]]                   | 6
+17  | [[Password Management Website]]                   | 7
 18  | [[Document Annotation and Linking]]               | 1
 19  | [[Betterbox]]                                     | 7
 20  | [[Craft Tutorials]]                               | 1
