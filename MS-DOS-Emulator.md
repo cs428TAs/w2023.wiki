@@ -1,4 +1,4 @@
-#The Project
+**The Project**
 
 ![image](https://user-images.githubusercontent.com/44741162/214105090-9c86f076-c7c3-458d-b99e-a94753148d20.png)
 
@@ -7,6 +7,6 @@ MS-DOS was the operating system that predated Windows as the major OS on PCs and
 
 Proposed by: Michael Norris
 
-#Interested Students
+**INTERESTED STUDENTS**
 
 Michael Norris
