@@ -13,3 +13,4 @@ Proposed by `Rembrand Paul Pardo`
 * Ashtyn Taylor
 * Jared Canizales
 * Rose McClure
+* Jacob Munyan
