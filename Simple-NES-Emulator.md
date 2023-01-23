@@ -26,3 +26,4 @@ As this has been done to death, documentation for the NES is very plentiful.
 - Patrick Rape
 - Tanner Ellison
 - Michael Norris
+- Jacob Munyan
