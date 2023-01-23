@@ -64,3 +64,4 @@ After the deadline for proposals are in, students will put their names on lists 
 40  | [[MS DOS Emulator]]                               | 1
 41  | [[Graduate School Application Manager]]           | 4
 42  | [[Snack Delivery]]                                | 3
+43  | [[Quantum]]                                       | 1
