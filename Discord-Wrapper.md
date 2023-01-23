@@ -5,3 +5,4 @@ Proposed by Megan Dahl
 INTERESTED STUDENTS
 * Megan Dahl
 * Dallin Stevens
+* Jacob Munyan
