@@ -23,3 +23,5 @@ Toren Trauntvein
 Jared Canizales
 
 Jacob Munyan
+
+Ren Strauss
