@@ -35,6 +35,7 @@ A quick mockup for the visual learners in the audience.
 * Adam Ryan
 * Marcus Tracy
 * Emma Harrington
+* Jacob Christensen
 * Angel Wheelwright
 * Andrew Moss - i’ve wanted to do something like this for a while. Sounds fun!
 * Seungyeol Baek
