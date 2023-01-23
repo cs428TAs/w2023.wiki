@@ -7,4 +7,4 @@ Yes, this is a legitimate project, though it's never gotten the votes to go forw
 Proposed by Bruce Webster
 
 INTERESTED STUDENTS
-Adam Gardner (I like this idea, but have no game dev experience at all)
+* Adam Gardner (I like this idea, but have no game dev experience at all)
