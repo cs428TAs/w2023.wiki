@@ -28,3 +28,4 @@ These are just things that I'd like to do, but they are in no way requirements f
 + Caleb Hunt
 + Jake Hamzawi
 + Jonah Bateman
++ Jared Canizales
