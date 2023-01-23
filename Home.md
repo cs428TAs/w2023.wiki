@@ -31,21 +31,21 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Discord Wrapper]]                               | 3
 7   | [[Messaging App]]                                 | 5
 8   | [[r place]]                                       | 5
-10  | [[EchoLog]]: Audio Journaling App                 | 8
+10  | [[EchoLog]]: Audio Journaling App                 | 9
 11  | [[Augmented Reality App]]                         | 1
 12  | [[Song to Sheet Music Transcription App]]         | 4
 13  | [[Online Portfolio]]                              | 10
 14  | [[Schemer]]                                       | 14
 15  | [[Idea Engine]]                                   | 3
 16  | [[Unity Game]]                                    | 7
-17  | [[Password Management Website]]                   | 8
+17  | [[Password Management Website]]                   | 9
 18  | [[Document Annotation and Linking]]               | 1
 19  | [[Betterbox]]                                     | 8
 20  | [[Craft Tutorials]]                               | 1
 21  | [[Sabio Scholar]]                                 | 3
 22  | [[Roguelike Songbuilder]]                         | 3
 23  | [[Cross Platform Playlist Sharing App]]           | 9
-24  | [[Subscription Management App]]                   | 16
+24  | [[Subscription Management App]]                   | 17
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 9
 26  | [[OpenGL Basic Game Engine]]                      | 6
 27  | [[AI Game Agent]]                                 | 3
