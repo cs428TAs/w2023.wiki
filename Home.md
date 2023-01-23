@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 0   | [[Sample Project]]                                | 1
-1   | [[Quoridor]]                                      | 15
+1   | [[Quoridor]]                                      | 16
 2   | [[Screensaver]]                                   | 1
 3   | [[Frasgird]]                                      | 1
 4   | [[Online Store]]                                  | 3
@@ -46,7 +46,7 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Roguelike Songbuilder]]                         | 3
 23  | [[Cross Platform Playlist Sharing App]]           | 9
 24  | [[Subscription Management App]]                   | 17
-25  | [[Unreal Engine Game with Networked Multiplayer]] | 9
+25  | [[Unreal Engine Game with Networked Multiplayer]] | 10
 26  | [[OpenGL Basic Game Engine]]                      | 6
 27  | [[AI Game Agent]]                                 | 3
 28  | [[Procedural Generation Unity]]                   | 4
@@ -60,7 +60,7 @@ After the deadline for proposals are in, students will put their names on lists 
 36  | [ClerkX](https://github.com/cs428TAs/w2023/wiki/ClerkX:-AI-receptionist) | 1
 37  | [Appducer](https://github.com/cs428TAs/w2023/wiki/APPducer:-A-website-that-creates-apps-for-small-businesses) | 2
 38  | [Nebula](https://github.com/cs428TAs/w2023/wiki/Nebula:-App-to-sell-and-buy-housing-contracts) | 9
-39  | [[Snake Tron]]                                    | 7
+39  | [[Snake Tron]]                                    | 8
 40  | [[MS DOS Emulator]]                               | 1
 41  | [[Graduate School Application Manager]]           | 4
 42  | [[Snack Delivery]]                                | 3
