@@ -3,3 +3,4 @@ I think procedural generation is really cool, so it could be fun to add it on to
 # Interested:
 - Nathan Larsen
 - Cameron Clark
+- Connor Pemberton
