@@ -43,3 +43,4 @@ A quick mockup for the visual learners in the audience.
 * Philip Richey
 * Toren Trauntvein
 * Adam Gardner
+* Jacob Munyan
