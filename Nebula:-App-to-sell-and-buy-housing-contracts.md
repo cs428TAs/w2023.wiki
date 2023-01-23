@@ -15,3 +15,4 @@ Proposed by `Rembrand Paul Pardo`
 * Jared Canizales
 * Rose McClure
 * Jacob Munyan
+* Jared Wilson
