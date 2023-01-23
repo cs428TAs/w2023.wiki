@@ -11,3 +11,4 @@ Interested Students:
 Andrew Winsborrow
 Dallin Stevens
 Austin Reid
+Cori Nally
