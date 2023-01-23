@@ -19,3 +19,5 @@ Colby Lyman
 Jeremy Payne
 
 Jared Canizales
+
+Ren Strauss
