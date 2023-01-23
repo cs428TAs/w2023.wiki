@@ -40,7 +40,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Unity Game]]                                    | 6
 17  | [[Password Management Website]]                   | 5
 18  | [[Document Annotation and Linking]]               | 1
-19  | [[Betterbox]]                                     | 6
+19  | [[Betterbox]]                                     | 7
 20  | [[Craft Tutorials]]                               | 1
 21  | [[Sabio Scholar]]                                 | 3
 22  | [[Roguelike Songbuilder]]                         | 2
