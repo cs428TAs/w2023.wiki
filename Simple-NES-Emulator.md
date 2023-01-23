@@ -27,3 +27,4 @@ As this has been done to death, documentation for the NES is very plentiful.
 - Tanner Ellison
 - Michael Norris
 - Jacob Munyan
+- Jacob Rawlings
