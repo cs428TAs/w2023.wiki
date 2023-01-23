@@ -8,3 +8,5 @@ I think it would be fun to do this for android. Most of us have more experience 
 
 # Interested?
 Dallin Stevens
+
+Rose McClure
