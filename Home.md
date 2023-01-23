@@ -29,7 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Online Store]]                                  | 2
 5   | [[BYU RPG Style Game]]                            | 8
 6   | [[Discord Wrapper]]                               | 2
-7   | [[Messaging App]]                                 | 1
+7   | [[Messaging App]]                                 | 3
 8   | [[r place]]                                       | 3
 10  | [[EchoLog]]: Audio Journaling App                 | 6
 11  | [[Augmented Reality App]]                         | 1
