@@ -14,3 +14,4 @@ proposed by Ryan Ogden
 * Justin McKeen
 * Adam Ryan
 * Matthew George
+* Rose McClure
