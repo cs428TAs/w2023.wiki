@@ -16,3 +16,4 @@ proposed by Ryan Ogden
 * Matthew George
 * Rose McClure
 * Jacob Munyan
+* Emily Teng
