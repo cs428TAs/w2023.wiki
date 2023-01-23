@@ -57,6 +57,6 @@ After the deadline for proposals are in, students will put their names on lists 
 33  | [[Simple NES Emulator]]                           | 6
 34  | [[Aardvark]]                                      | 5
 35  | [[Friend Queue]]                                  | 1
-36  | [[ClerkX]]                                        | 1
-37  | [[Appducer]]                                      | 2
-38  | [Nebula](https://github.com/cs428TAs/w2023/wiki/Nebula:-App-to-sell-and-buy-housing-contracts)                                        | 6
+36  | [ClerkX](https://github.com/cs428TAs/w2023/wiki/ClerkX:-AI-receptionist) | 1
+37  | [Appducer](https://github.com/cs428TAs/w2023/wiki/APPducer:-A-website-that-creates-apps-for-small-businesses) | 2
+38  | [Nebula](https://github.com/cs428TAs/w2023/wiki/Nebula:-App-to-sell-and-buy-housing-contracts) | 6
