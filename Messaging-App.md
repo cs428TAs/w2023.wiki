@@ -5,3 +5,4 @@ I spent about 5 hours during Christmas break making a super simple Socket.io mes
 Students Interested:
 * Ammon Quackenbush
 * Todd Froisland
+* Jared Canizales
