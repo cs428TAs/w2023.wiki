@@ -24,3 +24,5 @@ Patrick Rape
 Jacob Munyan
 
 Ren Strauss
+
+Emily Teng
