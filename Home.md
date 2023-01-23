@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 0   | [[Sample Project]]                                | 1
-1   | [[Quoridor]]                                      | 12
+1   | [[Quoridor]]                                      | 13
 2   | [[Screensaver]]                                   | 1
 3   | [[Frasgird]]                                      | 1
 4   | [[Online Store]]                                  | 3
@@ -44,7 +44,7 @@ After the deadline for proposals are in, students will put their names on lists 
 20  | [[Craft Tutorials]]                               | 1
 21  | [[Sabio Scholar]]                                 | 3
 22  | [[Roguelike Songbuilder]]                         | 3
-23  | [[Cross Platform Playlist Sharing App]]           | 6
+23  | [[Cross Platform Playlist Sharing App]]           | 7
 24  | [[Subscription Management App]]                   | 13
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 8
 26  | [[OpenGL Basic Game Engine]]                      | 5
