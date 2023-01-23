@@ -1,0 +1,1 @@
+It's a pretty simple idea: we code snake, but make it a two-player version that functions like Tron. The player that collects the most apples before dying wins. The tricky part would be getting two devices to talk to each other.
