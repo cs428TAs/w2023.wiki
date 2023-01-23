@@ -27,4 +27,5 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Jake Edvenson
 * Ashtyn Taylor
 * Jared Canizales
+* Justin Lapicola
 * Jacob Munyan
