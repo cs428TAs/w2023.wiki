@@ -14,3 +14,5 @@ Lance Meurs
 Austin Reid
 
 Rose McClure
+
+Kate Gammon
