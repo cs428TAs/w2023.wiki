@@ -61,3 +61,4 @@ After the deadline for proposals are in, students will put their names on lists 
 37  | [Appducer](https://github.com/cs428TAs/w2023/wiki/APPducer:-A-website-that-creates-apps-for-small-businesses) | 2
 38  | [Nebula](https://github.com/cs428TAs/w2023/wiki/Nebula:-App-to-sell-and-buy-housing-contracts) | 6
 39  | [[Snake Tron]]                                    | 6
+40  | [[MS DOS Emulator]]                               | 1
