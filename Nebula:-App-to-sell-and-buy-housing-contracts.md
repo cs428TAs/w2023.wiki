@@ -11,3 +11,4 @@ Proposed by `Rembrand Paul Pardo`
 * Dallin Stevens
 * Josh Mann - I already know how to use that technology
 * Ashtyn Taylor
+* Jared Canizales
