@@ -21,10 +21,10 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Kyungwoo Jo
 * Seungyeol Baek
 * Todd Froisland
+* Jacob Christensen
 * Andrew Winsborrow
 * Adam Gardner
 * Jake Edvenson
 * Ashtyn Taylor
-* Jacob Christensen
 * Jared Canizales
 * Jacob Munyan
