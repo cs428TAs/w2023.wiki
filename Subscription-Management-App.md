@@ -25,3 +25,4 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Adam Gardner
 * Jake Edvenson
 * Ashtyn Taylor
+* Jared Canizales
