@@ -25,3 +25,4 @@ As this has been done to death, documentation for the NES is very plentiful.
 - Cameron Clark
 - Patrick Rape
 - Tanner Ellison
+- Michael Norris
