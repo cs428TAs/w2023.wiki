@@ -23,3 +23,4 @@ The idea is to make a video game version of this so you can play with others onl
 * Jake Hamzawi
 * Jared Canizales
 * Nick McMurdie
+* Tanner Ellison
