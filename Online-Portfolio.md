@@ -19,3 +19,5 @@ Dallin Stevens
 Todd Froisland
 
 Toren Trauntvein
+
+Jared Canizales
