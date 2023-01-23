@@ -30,3 +30,5 @@ Ren Strauss
 Conner Hammond
 
 Adam Gardner
+
+Jared Canizales
