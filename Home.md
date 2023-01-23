@@ -53,7 +53,7 @@ After the deadline for proposals are in, students will put their names on lists 
 29  | [[Hack The Box Vulnerable Machine]]               | 4
 30  | [[Personal Planner App]]                          | 1
 31  | [[Small Business Resource Planner]]               | 5
-32  | [[Travel Itinerary App]]                          | 2
+32  | [[Travel Itinerary App]]                          | 3
 33  | [[Simple NES Emulator]]                           | 5
 34  | [[Aardvark]]                                      | 5
 35  | [[Friend Queue]]                                  | 1
