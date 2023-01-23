@@ -12,3 +12,5 @@ Austin McKamey
 Lance Meurs
 
 Austin Reid
+
+Rose McClure
