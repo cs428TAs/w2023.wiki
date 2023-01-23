@@ -12,21 +12,9 @@ There is a good amount of replay-ability with this game with multiple strategies
 
 The idea is to make a video game version of this so you can play with others online.  This would require a server client architecture.  The game logic for this should be strait forward and easy to implement.  The style can be as simple or detailed as needed, and the networking could also be dropped depending on development time.
 
-# Interested?
+# Final Group
 
 * Colby Weber
-* Megan Dahl
-* Ammon Quackenbush (as long as someone else has game dev experience--I don't)
-* Caleb Hunt (love me some networking, and it could be a CLI program for all I care about graphics)
-* Emma Harrington
-* Helaman Lee
-* Jake Hamzawi
-* Jared Canizales
 * Nick McMurdie
-* Tanner Ellison
-* Adam Gardner
-* Connor Pemberton
-* Jacob Munyan
-* Jacob Christensen
-* Nathan Larsen
 * Nathan Burnett
+* Jake Edvenson
