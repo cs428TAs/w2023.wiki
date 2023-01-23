@@ -43,7 +43,7 @@ After the deadline for proposals are in, students will put their names on lists 
 19  | [[Betterbox]]                                     | 7
 20  | [[Craft Tutorials]]                               | 1
 21  | [[Sabio Scholar]]                                 | 3
-22  | [[Roguelike Songbuilder]]                         | 2
+22  | [[Roguelike Songbuilder]]                         | 3
 23  | [[Cross Platform Playlist Sharing App]]           | 6
 24  | [[Subscription Management App]]                   | 12
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 7
