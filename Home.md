@@ -62,3 +62,4 @@ After the deadline for proposals are in, students will put their names on lists 
 38  | [Nebula](https://github.com/cs428TAs/w2023/wiki/Nebula:-App-to-sell-and-buy-housing-contracts) | 6
 39  | [[Snake Tron]]                                    | 6
 40  | [[MS DOS Emulator]]                               | 1
+41  | [[Graduate School Application Manager]]           | 4
