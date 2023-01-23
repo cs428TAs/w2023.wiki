@@ -23,3 +23,4 @@ As this has been done to death, documentation for the NES is very plentiful.
 - Jake Edvenson
 - Jonah Bateman
 - Cameron Clark
+- Patrick Rape
