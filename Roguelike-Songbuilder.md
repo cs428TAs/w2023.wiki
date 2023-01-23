@@ -11,3 +11,4 @@ Proposed by Carolynn Chang
 * Carolynn Chang
 * Westen Masterson
 * Connor Pemberton
+* Jacob Rawlings
