@@ -8,7 +8,7 @@ Andrew Winsborow
 
 
 Interested Students:
-Andrew Winsborrow
-Dallin Stevens
-Austin Reid
+Andrew Winsborrow, 
+Dallin Stevens, 
+Austin Reid, 
 Cori Nally
