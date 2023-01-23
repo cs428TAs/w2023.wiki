@@ -1,17 +1,19 @@
-Background
+## Background
 
 When I interned last summer, I remember cloning the repository for a project and spending 2-3 hours trying to get it to run. I went through many different StackOverflow posts, but none fixed the error message I was seeing. I finally asked a co-worker, who told me it would only run in Node 10.x.x. I wished there had been a resource somewhere, where I could have checked this.  
 
-The Project
+## The Project
 
 Aardvark would be a website where a team of software developers can post their bugs/error messages with their solutions. Each team would have their own board of bugs, so that developers on their team can search by error message and find the solution quickly. This will save valuable time for developers. Will feature a way to upvote/downvote solutions to a bug/error. It's called Aardvark because it eats the bugs.
 
 Proposed by: Dallin Bowie
 
-Interested:
+## Interested:
 
 Jonah Bateman
 
 Dallan Adamson
 
 Colby Lyman
+
+Jeremy Payne
