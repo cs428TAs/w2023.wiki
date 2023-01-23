@@ -30,3 +30,4 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Justin Lapicola
 * Jacob Munyan
 * Emily Teng
+* Jared Wilson
