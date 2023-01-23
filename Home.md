@@ -52,7 +52,7 @@ After the deadline for proposals are in, students will put their names on lists 
 28  | [[Procedural Generation Unity]]                   | 2
 29  | [[Hack The Box Vulnerable Machine]]               | 4
 30  | [[Personal Planner App]]                          | 2
-31  | [[Small Business Resource Planner]]               | 5
+31  | [[Small Business Resource Planner]]               | 6
 32  | [[Travel Itinerary App]]                          | 3
 33  | [[Simple NES Emulator]]                           | 5
 34  | [[Aardvark]]                                      | 5
