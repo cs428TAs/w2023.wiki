@@ -22,3 +22,5 @@ Nick McMurdie
 Patrick Rape
 
 Jacob Munyan
+
+Ren Strauss
