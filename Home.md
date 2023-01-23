@@ -59,4 +59,4 @@ After the deadline for proposals are in, students will put their names on lists 
 35  | [[Friend Queue]]                                  | 1
 36  | [[ClerkX]]                                        | 1
 37  | [[Appducer]]                                      | 2
-38  | [[Nebula]]                                        | 5
+38  | [[Nebula]]                                        | 6
