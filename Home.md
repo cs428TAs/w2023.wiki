@@ -65,3 +65,4 @@ After the deadline for proposals are in, students will put their names on lists 
 41  | [[Graduate School Application Manager]]           | 4
 42  | [[Snack Delivery]]                                | 3
 43  | [[Quantum]]: Financial Planning App               | 1
+45  | [[Car Diagnostics App]]                           | 0
