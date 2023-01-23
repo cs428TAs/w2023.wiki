@@ -37,7 +37,7 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Online Portfolio]]                              | 8
 14  | [[Schemer]]                                       | 10
 15  | [[Idea Engine]]                                   | 3
-16  | [[Unity Game]]                                    | 6
+16  | [[Unity Game]]                                    | 7
 17  | [[Password Management Website]]                   | 6
 18  | [[Document Annotation and Linking]]               | 1
 19  | [[Betterbox]]                                     | 7
@@ -46,7 +46,7 @@ After the deadline for proposals are in, students will put their names on lists 
 22  | [[Roguelike Songbuilder]]                         | 2
 23  | [[Cross Platform Playlist Sharing App]]           | 6
 24  | [[Subscription Management App]]                   | 12
-25  | [[Unreal Engine Game with Networked Multiplayer]] | 5
+25  | [[Unreal Engine Game with Networked Multiplayer]] | 7
 26  | [[OpenGL Basic Game Engine]]                      | 5
 27  | [[AI Game Agent]]                                 | 3
 28  | [[Procedural Generation Unity]]                   | 2
