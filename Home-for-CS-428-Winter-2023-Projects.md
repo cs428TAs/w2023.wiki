@@ -22,3 +22,15 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
+ 1  |   Aardvark                                        |                            
+ 2  |   Better Box                                      |                           
+ 3  |   Echolog                                         |                   
+ 4  |   Nebula                                          |   
+ 5  |   NES                                             | 
+ 6  |   Quoridor                                        |              6
+ 7  |   Recipe Finder                                   |  
+ 8  |   Schemer                                         | 
+ 9  |   Small Business                                  |   
+ 10 |   Snake Tron                                      |                     
+ 11 |   Subscription Manager                            |             
+ 12 |   Unreal Engine                                   | 
