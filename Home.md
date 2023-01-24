@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[BYU RPG Style Game]]                            | 10
 6   | [[Discord Wrapper]]                               | 3
 7   | [[Messaging App]]                                 | 5
-8   | [[r place]]                                       | 5
+8   | [r/place](https://github.com/cs428TAs/w2023/wiki/r-place) | 5
 10  | [[EchoLog]]: Audio Journaling App                 | 9
 11  | [[Augmented Reality App]]                         | 1
 12  | [[Song to Sheet Music Transcription App]]         | 4
