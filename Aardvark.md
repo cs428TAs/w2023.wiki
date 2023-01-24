@@ -21,3 +21,7 @@ Jeremy Payne
 Jared Canizales
 
 Ren Strauss
+
+## Team Members
+
+Angel Wheelwright
