@@ -16,6 +16,7 @@ This project is a mobile application that allows users to rate and give opinions
 * Kate Gammon
 
 ## Repository
+[https://gitlab.com/betterbox](https://gitlab.com/betterbox)
 
 ## Tech Stack
 
