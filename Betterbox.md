@@ -1,20 +1,32 @@
-# Movie Mobile Application
-This project is a Mobile Application that allows users to rate and give opinions on movies. The app will be similar to letterbox. 
-The app will allow users to follow friends and have a feed similar to twitter.
+# Betterbox — Movie-Rating Mobile Application
+This project is a mobile application that allows users to rate and give opinions on movies. The app domain will be similar to Letterboxd, but with a feed and social mechanic (following, posting, etc.) more similar to Twitter.
 
-## Interested students
-Conner Hammond
+## Project Members & Roles
 
-Dallin Huff
+* Conner Hammond
 
-Austin McKamey
+* Dallin Huff
 
-Lance Meurs
+* Austin McKamey
 
-Austin Reid
+* Lance Meurs
 
-Rose McClure
+* Austin Reid
 
-Kate Gammon
+* Kate Gammon
 
-Jacob Munyan
+## Repository
+
+## Tech Stack
+
+### DB
+
+MongoDB? SQL?
+
+### Backend / API
+
+Node/Express? Dedicated web server or serverless?
+
+### Frontend / App Client
+
+React Native with EAS
