@@ -22,15 +22,15 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
- 1  |   Aardvark                                        |                            
- 2  |   Better Box                                      |                           
- 3  |   Echolog                                         |                   
- 4  |   Nebula                                          |   
- 5  |   NES                                             | 
- 6  |   Quoridor                                        |              6
- 7  |   Recipe Finder                                   |  
- 8  |   Schemer                                         | 
- 9  |   Small Business                                  |   
- 10 |   Snake Tron                                      |                     
- 11 |   Subscription Manager                            |             
- 12 |   Unreal Engine                                   | 
+ 1  |   [[Aardvark]]                                    |                            
+ 2  |   [[Betterbox]]                                   |                           
+ 3  |   [[Echolog]]                                     |                   
+ 4  | [[Nebula: App to sell and buy housing contracts]] |   
+ 5  |   [[Quoridor]]                                    |              6
+ 6  |   [[Recipes Manager]]                             |  
+ 7  |   [[Schemer]]                                     | 
+ 8  |   [[Simple NES Emulator]]                         |
+ 9  |   [[Small Business Resource Planner]]             |   
+ 10 |   [[Snake Tron]]                                  |                     
+ 11 |   [[Subscription Management App]]                 |             
+ 12 | [[Unreal Engine Game with Networked Multiplayer]] | 
