@@ -18,3 +18,5 @@ The idea is to make a video game version of this so you can play with others onl
 * Nick McMurdie
 * Nathan Burnett
 * Jake Edvenson
+* Tanner Ellison
+* Helaman Lee
