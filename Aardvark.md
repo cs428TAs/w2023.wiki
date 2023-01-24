@@ -29,3 +29,7 @@ Dallin Bowie
 Ren Strauss
 
 Angel Wheelwright
+
+Jeremy Payne
+
+Jared Wilson
