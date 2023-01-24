@@ -24,4 +24,8 @@ Ren Strauss
 
 ## Team Members
 
+Dallin Bowie
+
+Ren Strauss
+
 Angel Wheelwright
