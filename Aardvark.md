@@ -8,7 +8,7 @@ Aardvark would be a website where a team of software developers can post their b
 
 Proposed by: Dallin Bowie
 
-## Interested:
+## Interested
 
 Jonah Bateman
 
