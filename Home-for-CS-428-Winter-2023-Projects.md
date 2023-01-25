@@ -32,5 +32,5 @@ After the deadline for proposals are in, students will put their names on lists 
  8  |   [[Simple NES Emulator]]                         |
  9  |   [[Small Business Resource Planner]]             |   
  10 |   [[Snake Tron]]                                  |                     
- 11 |   [[Subscription Management App]]                 |             
+ 11 |   [[Subscription Management App]]                 |             7
  12 | [[Unreal Engine Game with Networked Multiplayer]] | 
