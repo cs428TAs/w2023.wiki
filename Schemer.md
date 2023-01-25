@@ -30,6 +30,15 @@ A quick mockup for the visual learners in the audience.
 * Store the text of the story and be able to save changes to the text.
 * Store data for characters that can be fetched and displayed on the website.
 
+## Actual Group Members;
+* Jacob Christensen
+* Emma Harrington
+* Drew Moss
+* Adam Ryan
+* Eric Spencer
+* Marcus Tracy
+
+
 
 ## Interested:
 * Adam Ryan
