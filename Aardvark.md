@@ -10,31 +10,20 @@ Proposed by: Dallin Bowie
 
 ## Interested
 
-Jonah Bateman
-
-Dallan Adamson
-
-Colby Lyman
-
-Jeremy Payne
-
-Jared Canizales
-
-Ren Strauss
+* Jonah Bateman
+* Dallan Adamson
+* Colby Lyman
+* Jeremy Payne
+* Jared Canizales
+* Ren Strauss
 
 ## Team Members
 
-Dallin Bowie
-
-Ren Strauss
-
-Angel Wheelwright
-
-Jeremy Payne
-
-Jared Wilson
-
-Dallan Adamson
-
-Colby Lyman
+* Dallin Bowie
+* Ren Strauss
+* Angel Wheelwright
+* Jeremy Payne
+* Jared Wilson
+* Dallan Adamson
+* Colby Lyman
 
