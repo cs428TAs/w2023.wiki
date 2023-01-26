@@ -66,3 +66,4 @@ After the deadline for proposals are in, students will put their names on lists 
 42  | [[Snack Delivery]]                                | 3
 43  | [[Quantum]]: Financial Planning App               | 1
 45  | [[Car Diagnostics App]]                           | 0
+46  | [[Pantry ++]]                                     | 6
