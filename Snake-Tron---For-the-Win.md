@@ -12,10 +12,14 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 
 
 ## Members: 
-- Kevin Hilton
-- Bryson Fenn 
-- Jacob Ballard
-- Jacob Noorda
-- Tanner Pearson
-- Ammon Quackenbush
-- Alexander Zaugg
+- Kevin Hilton: 
+- Bryson Fenn: Assistant to the Chief Architect
+- Jacob Ballard: Rando
+- Jacob Noorda: Floater
+- Tanner Pearson: Omaha
+- Ammon Quackenbush: SME
+- Alexander Zaugg: Chief Architect
+
+### Cool Stuff To Add/Stretch Goals
+
+
