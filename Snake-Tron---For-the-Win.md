@@ -12,7 +12,7 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 
 
 ## Members: 
-- Kevin Hilton: 
+- Kevin Hilton: Project Manager
 - Bryson Fenn: Assistant to the Chief Architect
 - Jacob Ballard: Rando
 - Jacob Noorda: Floater
@@ -21,5 +21,13 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 - Alexander Zaugg: Chief Architect
 
 ### Cool Stuff To Add/Stretch Goals
-
+- 3-4 players
+- Movable map, barriers
+- Multiple fruits and/or powerups
+- Lighting bolt makes you go faster
+- Different Backgrounds
+- AI opponent (If we really need extra stuff)
+- Additional 2-player game modes (solving puzzles. Call it fire snake and water.. snake)
+- Enhanced Graphics for snakes, fruit, and barriers
+- Android app for client
 
