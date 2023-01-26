@@ -1,4 +1,13 @@
-It's a pretty simple idea: we code snake, but make it a two-player version that functions like Tron, where if one player runs into another player, they die. The player that collects the most apples before dying wins. The tricky part would be getting two devices to talk to each other.
+It's a pretty simple idea: we code snake, but make it a two-player version that functions like Tron, where if one player runs into another player, they die. The player that collects the most apples before dying wins. The tricky part will be getting two devices to talk to each other.
+
+## Members: 
+- Kevin Hilton: Project Manager
+- Bryson Fenn: Assistant to the Chief Architect
+- Jacob Ballard: Rando
+- Jacob Noorda: Floater
+- Tanner Pearson: Omaha
+- Ammon Quackenbush: SME
+- Alexander Zaugg: Chief Architect
 
 ## Minimum Requirements for Snake Tron:
 > - Browser client
@@ -9,16 +18,6 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 > - Stationary blank map
 > - 1 fruit at a time, randomly generated
 > - Basic graphics (circle for fruit, block for snake, etc.)
-
-
-## Members: 
-- Kevin Hilton: Project Manager
-- Bryson Fenn: Assistant to the Chief Architect
-- Jacob Ballard: Rando
-- Jacob Noorda: Floater
-- Tanner Pearson: Omaha
-- Ammon Quackenbush: SME
-- Alexander Zaugg: Chief Architect
 
 ### Cool Stuff To Add/Stretch Goals
 - 3-4 players
