@@ -11,7 +11,7 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 > - Basic graphics (circle for fruit, block for snake, etc.)
 
 
-Members: 
+## Members: 
 - Kevin Hilton
 - Bryson Fenn 
 - Jacob Ballard
