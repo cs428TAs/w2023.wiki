@@ -14,6 +14,7 @@ I have tried selling my housing contract and I had so much trouble finding peopl
 * Philip Richey
 * Caleb Hunt
 
-Chief Architect: Josh Mann \n
+Chief Architect: Josh Mann
+
 Project Manager: Rembrand P. Pardo
 
