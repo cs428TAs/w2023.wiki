@@ -21,22 +21,3 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Justin Lapicola
 * Ashtyn Taylor
 * Toren Trauntvein
-
-# Interested
-* (proposed by) Toren Trauntvein
-* Kate Gammon
-* Ammon Quackenbush
-* Kurumi Asano
-* Kyungwoo Jo
-* Seungyeol Baek
-* Todd Froisland
-* Jacob Christensen
-* Andrew Winsborrow
-* Adam Gardner
-* Jake Edvenson
-* Ashtyn Taylor
-* Jared Canizales
-* Justin Lapicola
-* Jacob Munyan
-* Emily Teng
-* Jared Wilson
