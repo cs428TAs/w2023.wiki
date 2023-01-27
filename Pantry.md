@@ -13,7 +13,7 @@ https://github.com/Paytonjhall/Pantry-
 * Payton Hall
 * Minhoru Cotache
 * James Isabell
-* Jae O
+* Jae Moon
 
 ## Tech Stack
 
