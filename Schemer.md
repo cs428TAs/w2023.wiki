@@ -17,6 +17,7 @@ A quick mockup for the visual learners in the audience.
 * Quick lookup for synonyms / definitions. (Basically, call an API for websters or dictionary.com and display it on our website)
 * Connecting quotes to specific characters.
 * Charts / projections for character arcs. Link them to events in the story
+* Timeline for plot events (who was where when)
 
 ## Technical Requirements:
 ### General:
