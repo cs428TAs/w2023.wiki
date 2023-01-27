@@ -1,4 +1,4 @@
-#Proposal 
+# Proposal 
 PROPOSED BY: Rembrand Paul Pardo
 Nebula, a place where contracts come to die and be born again. 
 This is a serious project. People need this app. There is not a lot of solutions for this problem that hundreds of students have to deal with. 
@@ -14,7 +14,6 @@ I have tried selling my housing contract and I had so much trouble finding peopl
 * Philip Richey
 * Caleb Hunt
 
-Chief Architect: Josh Mann
-
-Project Manager: Rembrand P. Pardo
+ Chief Architect: Josh Mann
+ Project Manager: Rembrand P. Pardo
 
