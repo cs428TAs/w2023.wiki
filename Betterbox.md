@@ -22,12 +22,12 @@ This project is a mobile application that allows users to rate and give opinions
 
 ### DB
 
-MongoDB? SQL?
+MongoDB or Amazon DocumentDB
 
 ### Backend / API
 
-Node/Express? Dedicated web server or serverless?
+Node/Express - hosted on an EC2 Instance
 
 ### Frontend / App Client
 
-React Native with EAS
+React Native with Expo & EAS
