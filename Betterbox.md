@@ -3,17 +3,12 @@ This project is a mobile application that allows users to rate and give opinions
 
 ## Project Members & Roles
 
-* Conner Hammond
-
-* Dallin Huff
-
-* Austin McKamey
-
-* Lance Meurs
-
-* Austin Reid
-
-* Kate Gammon
+* Conner Hammond - Project Manager
+* Lance Meurs - Chief Architect
+* Dallin Huff - CI/CD+DevOps Specialist & Developer
+* Austin Reid - UX Specialist & Developer
+* Austin McKamey - Developer
+* Kate Gammon - Developer
 
 ## Repository
 [https://gitlab.com/betterbox](https://gitlab.com/betterbox)
