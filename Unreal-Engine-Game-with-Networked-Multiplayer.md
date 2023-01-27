@@ -8,11 +8,7 @@ Some easy go to games could be some kind of shooter or brawler. Or we could do a
 - Westen Masterson
 - John Stout
 - Carolynn Chang
-- Helaman Lee
-- Colby Weber
-- Tanner Ellison
 - Connor Pemberton
-- Josh Mann
-- Jacob Munyan
 - Nathan Larsen
 - Andrew Winsborrow
+- Jeffrey Arnold
