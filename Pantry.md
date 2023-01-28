@@ -14,6 +14,7 @@ https://github.com/Paytonjhall/Pantry-
 * Minhoru Cotache
 * James Isabell
 * Jae Moon
+* Rose McClure
 
 ## Tech Stack
 
