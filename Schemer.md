@@ -1,4 +1,5 @@
 # Schemer – A tool for Fiction writers
+## Link to project wiki https://github.com/BYU-CS-428-Schemer/Schemer/wiki
 ## Project Description
 Build a website that helps authors of Fiction novels organize their plots, characters, and settings. 
 
