@@ -11,7 +11,6 @@ I have tried selling my housing contract and I had so much trouble finding peopl
 
 * Rembrand P. Pardo
 * Josh Mann
-* Rose McClure
 * Philip Richey
 * Caleb Hunt
 
