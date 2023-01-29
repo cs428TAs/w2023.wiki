@@ -23,7 +23,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 0   | [[Sample Project]]                                | 1
-1   | [[Quoridor]]                                      | 16
+1   | [[Quoridor]]                                      | 6
 2   | [[Screensaver]]                                   | 1
 3   | [[Frasgird]]                                      | 1
 4   | [[Online Store]]                                  | 3
@@ -54,7 +54,7 @@ After the deadline for proposals are in, students will put their names on lists 
 30  | [[Personal Planner App]]                          | 2
 31  | [[Small Business Resource Planner]]               | 7
 32  | [[Travel Itinerary App]]                          | 4
-33  | [[Simple NES Emulator]]                           | 11
+33  | [[Simple NES Emulator]]                           | 6
 34  | [[Aardvark]]                                      | 5
 35  | [[Friend Queue]]                                  | 1
 36  | [ClerkX](https://github.com/cs428TAs/w2023/wiki/ClerkX:-AI-receptionist) | 1
