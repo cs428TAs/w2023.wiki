@@ -2,10 +2,10 @@ I had this idea to build a web app (React/Node/AWS - based) that would work as a
 Alternatively, we could pivot the idea and move towards a platform for buying, selling, and managing small businesses. This project would probably just focus on building the initial login, registration, and auth structure and allow the user to add a business to their list of small businesses they want to manage. Anything after that would be a bonus.
 
 
-# Interested?
+# Team Members
 * Hunter Hansen
 * Dallin Stevens
 * Todd Froisland
-* Philip Richey
-* Rose McClure
-* Patrick Rape
+* Adam Gardner
+* Matthew George
+* Amadeus Peterson
