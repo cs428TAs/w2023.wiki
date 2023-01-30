@@ -32,5 +32,5 @@ After the deadline for proposals are in, students will put their names on lists 
  8  |   [[Simple NES Emulator]]                         |
  9  |   [[Vendanza]]             |   
  10 |   [[Snake Tron For the Win]]                      |             7       
- 11 |   [[Subscription Management App]]                 |             7
+ 11 |   [[Subscription Management App]]                 |             5
  12 | [[Unreal Engine Game with Networked Multiplayer]] |             7
