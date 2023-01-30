@@ -2,14 +2,14 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 
 ## Members: 
 - Kevin Hilton: Project Manager
-- Bryson Fenn: Assistant to the Chief Architect
-- Jacob Ballard: Rando
-- Jacob Noorda: Floater
-- Tanner Pearson: Omaha
-- Ammon Quackenbush: SME
 - Alexander Zaugg: Chief Architect
+- Bryson Fenn: Assistant to the Chief Architect
+- Ammon Quackenbush: Back-End Programmer
+- Jacob Ballard: Back-End Programmer
+- Jacob Noorda: Front-End Programmer
+- Tanner Pearson: Front-End Programmer
 
-## Minimum Requirements for Snake Tron:
+## Minimum Requirements for The Famous Snake Tron FTW:
 > - Browser client
 > - Node js server on the cloud (Azure maybe)
 > - Cloud-based two-player connectivity.
