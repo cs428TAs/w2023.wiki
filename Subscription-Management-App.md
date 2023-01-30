@@ -13,11 +13,9 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * A way to calculate and update costs as the subscriptions are renewed and re-billed.
 * Push notifications from the back-end to the app when they need to be notified.
 
-# Actual Group Members:
+# Group Members:
 * Kurumi Asano
 * Seungyoul Baek
-* Jared Canizales
 * Kyungwoo Jo
-* Justin Lapicola
 * Ashtyn Taylor
 * Toren Trauntvein
