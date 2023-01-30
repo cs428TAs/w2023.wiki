@@ -24,3 +24,11 @@ The idea is to make a video game version of this so you can play with others onl
 * Helaman Lee
 
 ## #2 Organization Chart
+
+| Role | Person |
+| ---  | ---    |
+| Project Manager | Nathan Burnett |
+| Project Architect | Colby Weber |
+| Project UI Designer | Nick McMurdie |
+| Project Backend Programmers | Tanner Ellison & Helaman Lee |
+| Project File Organizer & Asset Creator | Jake Edvenson |
