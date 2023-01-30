@@ -23,10 +23,8 @@ These are just things that I'd like to do, but they are in no way requirements f
 + Frontend: -- Bubble tea (referenced above) is a Go library to create very pretty terminal applications. I think it would be awesome to use it here. Alternatively, as a web frontend, I'm pretty bored with websites, but HTML/CSS/Vue/etc. are so great to use. I think Wails (also referenced above) could be awesome here. It's like Electron in that the display is just a wrapper for a website, but it uses Go in the backend instead of Node.js. The "Hello World" application compiles down to 8MB (as opposed to Electron's 80MB+)
 + Backend architecture -- I'd love to use microservices. They're getting more and more popular (especially with Saas companies), and I also like the theory behind them. For example, it'd be nice to have one solution which just updates the canvas, another which broadcasts to everyone currently connected, and perhaps even one more which handles the initial connection (adding the user to a list of users, sending them the entire canvas, etc.).
 
-# Interested
+# Team Members
 
 + Caleb Hunt
-+ Jake Hamzawi
-+ Jonah Bateman
 + Jared Canizales
-+ Jacob Munyan
++ Justin Lapicola
