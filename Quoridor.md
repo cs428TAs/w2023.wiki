@@ -1,6 +1,20 @@
-[Deliverables](#Deliverables)
-[Status Reports](#Status-Reports)
-[Project Overview](#Project-Overview)
+# Table Of Contents
+
+## [Deliverables](#Deliverables)
+
+[#1: Final Group](#1-Final-Group)
+
+[#2: Organization Chart](#2-Organization-Chart)
+
+## [Status Reports](#Status-Reports)
+
+[#1: 2/4/2023](#242023)
+
+## [Project Overview](#Project-Overview-1)
+
+[How To Play](#How-To-Play)
+
+[The Project](#The-Project)
 
 # Deliverables
 ## #1 Final Group
