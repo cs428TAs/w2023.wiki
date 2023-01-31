@@ -6,6 +6,9 @@ Recipe finder will allow users to keep track of their kitchen inventory and make
 
 https://github.com/Paytonjhall/Pantry-
 
+## Status Reports
+* [Status Report (February 4, 2023)](https://docs.google.com/spreadsheets/d/1pAaU1IApUIPc40F_JhP38UWqqtQodz3JCCvuPbH1U_Y/edit#gid=1782112921)
+
 ## Org Chart
 
 ![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/7ff11a42c4ae8cf7e66d791f9e1807b337e98d8e/Org%20Chart.jpeg)
