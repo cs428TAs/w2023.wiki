@@ -25,35 +25,35 @@ https://github.com/Paytonjhall/Pantry-
 **Frontend**
 
 ## Roles and Responsibilities
-**Chief Architect (Payton Hall): **
+**Chief Architect (Payton Hall):**
 * Design the high-level software architecture
 * Review pull requests
 * Assist with code development
 
-**Project Manager (Heather Schone): **
+**Project Manager (Heather Schone):**
 * Update weekly status reports
 * Keep Wiki up to date
 * Report progress to corporate management
 * Assist with code development
 
-**UI/UX Lead (Minhoru Cotache): **
+**UI/UX Lead (Minhoru Cotache):**
 * Design user interface
 * Communicate with Chief Architect to make front-end architectural decisions
 * Assist Front-End Developer with implementing front-end architectural decisions
 
-**Front-End Developer (Rachel Grant): **
+**Front-End Developer (Rachel Grant):**
 * Work with UI/UX Lead to implement architectural decisions of the UI/UX Lead and Chief Architect
 * Fix bugs and test for usability
 
-**Back-End Lead (Jae Moon): **
+**Back-End Lead (Jae Moon):**
 * Communicate with UI/UX Manager regarding front-end interfaces
 * Communicate with Chief Architect to make back-end architectural decisions
 * Assist Back-End Developer with implementing back-end architectural decisions
 
-**Back-End Developer (Rose McClure): **
+**Back-End Developer (Rose McClure):**
 * Work with BAck-End Lead to implement architectural decisions of the Back-End Lead and Chief Architect
 * Manage database connections
 
-**Quality Assurance Lead (James Isabell): **
+**Quality Assurance Lead (James Isabell):**
 * Verify high code quality
 * Create integration tests for the software application
