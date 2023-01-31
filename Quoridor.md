@@ -1,4 +1,6 @@
-[Status Reports](#Status_Reports)
+[Deliverables](#Deliverables)
+[Status Reports](#Status-Reports)
+[Project Overview](#Project-Overview)
 
 # Deliverables
 ## #1 Final Group
