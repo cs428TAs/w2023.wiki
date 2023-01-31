@@ -11,7 +11,7 @@ https://github.com/Paytonjhall/Pantry-
 
 ## Org Chart
 
-![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/7ff11a42c4ae8cf7e66d791f9e1807b337e98d8e/Org%20Chart.jpeg)
+![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/01e0d372bfa44ff9fc4782958d696e2772bce72e/Org%20Chart.jpeg)
 
 
 ## Tech Stack
