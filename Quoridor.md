@@ -28,13 +28,13 @@
 
 ## #2 Organization Chart
 
-| Role | Person |
-| ---  | ---    |
-| Project Manager | Nathan Burnett |
-| Project Architect | Colby Weber |
-| Project UI Designer | Nick McMurdie |
-| Project Backend Programmers | Tanner Ellison & Helaman Lee |
-| Project File Organizer & Asset Creator | Jake Edvenson |
+| Role | Person | Responsibility |
+| ---  | ---    | ---            |
+| Project Manager | Nathan Burnett | Make sure project is on track and assign tasks, help either front end or back end depending on needs |
+| Project Architect | Colby Weber | Ensure software is consistent for whole project, design front and back end communication |
+| Project UI Designer | Nick McMurdie | Chief Designer for the front end of the project |
+| Project Back end Programmers | Tanner Ellison & Helaman Lee | Chief Designers for the back end of the project |
+| Project File Organizer & Asset Creator | Jake Edvenson | Design front end assets and compile weekly deliverables, assist front end development where needed. |
 
 # Status Reports
 ## [2/4/2023](https://github.com/cs428TAs/w2023/files/10542673/CS428-weekly-status-report.xlsx)
