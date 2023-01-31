@@ -32,11 +32,11 @@
 
 | Role | Person | Responsibility |
 | ---  | ---    | ---            |
-| Project Manager | Nathan Burnett | Make sure project is on track and assign tasks, help either front end or back end depending on needs |
-| Project Architect | Colby Weber | Ensure software is consistent for whole project, design front and back end communication |
-| Project UI Designer | Nick McMurdie | Chief Designer for the front end of the project |
-| Project Back end Programmers | Tanner Ellison & Helaman Lee | Chief Designers for the back end of the project |
-| Project File Organizer & Asset Creator | Jake Edvenson | Design front end assets and compile weekly deliverables, assist front end development where needed. |
+| Project Manager | Nathan Burnett | Makes sure project is on track and assign tasks, helps either on the front end or back end depending on the project's needs. |
+| Project Architect | Colby Weber | Ensures that the software is consistent for the whole project, designs both front and back end communication, leads in design decisions to allow for easy future linking of both ends of the software. |
+| Project UI Designer | Nick McMurdie | Chief Designer for the front end of the project handling UI, webpage design, and all necessary assets. |
+| Project Back end Programmers | Tanner Ellison & Helaman Lee | Chief Designers for the back end of the project handling game logic, server logic, and the game engine. |
+| Project File Organizer & Asset Creator | Jake Edvenson | Design front end assets and compile weekly deliverables for the team, manage the github wiki page, assist front end development where needed. |
 
 # Status Reports
 ## [2/4/2023](https://github.com/cs428TAs/w2023/files/10542673/CS428-weekly-status-report.xlsx)
