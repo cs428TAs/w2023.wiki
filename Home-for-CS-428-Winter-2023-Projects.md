@@ -27,7 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
  3  |   [[Echolog]]                                     |                   
  4  | [[Nebula: App to sell and buy housing contracts]] |   
  5  |   [[Quoridor]]                                    |              6
- 6  |   [[Pantry]]                                      |              6
+ 6  |   [[Pantry]]                                      |              7
  7  |   [[Schemer]]                                     | 
  8  |   [[Simple NES Emulator]]                         |
  9  |   [[Vendanza]]             |   
