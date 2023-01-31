@@ -6,17 +6,10 @@ Recipe finder will allow users to keep track of their kitchen inventory and make
 
 https://github.com/Paytonjhall/Pantry-
 
-## Project Members & Roles
+## Org Chart
 
 ![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/7ff11a42c4ae8cf7e66d791f9e1807b337e98d8e/Org%20Chart.jpeg)
 
-* Rachel Grant
-* Heather Schone
-* Payton Hall
-* Minhoru Cotache
-* James Isabell
-* Jae Moon
-* Rose McClure
 
 ## Tech Stack
 
