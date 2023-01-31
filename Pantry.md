@@ -8,6 +8,8 @@ https://github.com/Paytonjhall/Pantry-
 
 ## Project Members & Roles
 
+![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/7ff11a42c4ae8cf7e66d791f9e1807b337e98d8e/Org%20Chart.jpeg)
+
 * Rachel Grant
 * Heather Schone
 * Payton Hall
