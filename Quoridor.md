@@ -32,3 +32,8 @@ The idea is to make a video game version of this so you can play with others onl
 | Project UI Designer | Nick McMurdie |
 | Project Backend Programmers | Tanner Ellison & Helaman Lee |
 | Project File Organizer & Asset Creator | Jake Edvenson |
+
+# Status Reports
+## [2/4/2023](https://github.com/cs428TAs/w2023/files/10542673/CS428-weekly-status-report.xlsx)
+![image](https://user-images.githubusercontent.com/77412657/215661725-188b79cf-b865-4765-ab2b-325984673d57.png)
+
