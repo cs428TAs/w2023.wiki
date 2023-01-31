@@ -28,6 +28,8 @@
 
 ## #2 Organization Chart
 
+[Quoridor Team Organization.pdf](https://github.com/cs428TAs/w2023/files/10542873/Quoridor.Team.Organization.pdf)
+
 | Role | Person | Responsibility |
 | ---  | ---    | ---            |
 | Project Manager | Nathan Burnett | Make sure project is on track and assign tasks, help either front end or back end depending on needs |
