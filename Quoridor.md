@@ -1,12 +1,12 @@
 # Table Of Contents
 
-## [Deliverables](#Deliverables)
+## [Deliverables](#Deliverables-1)
 
 [#1: Final Group](#1-Final-Group)
 
 [#2: Organization Chart](#2-Organization-Chart)
 
-## [Status Reports](#Status-Reports)
+## [Status Reports](#Status-Reports-1)
 
 [#1: 2/4/2023](#242023)
 
