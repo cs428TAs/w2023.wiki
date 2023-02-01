@@ -4,7 +4,7 @@ When I interned last summer, I remember cloning the repository for a project and
 
 ## The Project
 
-Link to GitHub code repo: https://github.com/adamsdal/aadvark
+Link to GitHub code repo: https://github.com/rbstrauss98/aardvark <!--https://github.com/adamsdal/aadvark-->
 
 Aardvark would be a website where a team of software developers can post their bugs/error messages with their solutions. Each team would have their own board of bugs, so that developers on their team can search by error message and find the solution quickly. This will save valuable time for developers. Will feature a way to upvote/downvote solutions to a bug/error. It's called Aardvark because it eats the bugs.
 
@@ -28,4 +28,3 @@ Proposed by: Dallin Bowie
 * Jared Wilson
 * Dallan Adamson
 * Colby Lyman
-
