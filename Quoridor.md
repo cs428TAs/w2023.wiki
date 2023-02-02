@@ -39,8 +39,9 @@
 | Project File Organizer & Asset Creator | Jake Edvenson | Design front end assets and compile weekly deliverables for the team, manage the github wiki page, assist front end development where needed. |
 
 # Status Reports
-## [2/4/2023](https://github.com/cs428TAs/w2023/files/10542673/CS428-weekly-status-report.xlsx)
-![image](https://user-images.githubusercontent.com/77412657/215661725-188b79cf-b865-4765-ab2b-325984673d57.png)
+## [2/4/2023](https://github.com/cs428TAs/w2023/files/10572900/CS428.weekly.status.2-2-2023.xlsx)
+
+![image](https://user-images.githubusercontent.com/77412657/216435954-59d97011-f659-4eea-bea0-b15f3f5916f0.png)
 
 # Project Overview
 
