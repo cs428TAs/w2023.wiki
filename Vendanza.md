@@ -8,10 +8,12 @@ Alternatively, we could pivot the idea and move towards a platform for buying, s
 - AWS w/ Node.js for the backend
 - Github repos for collaboration
 
-# Team Members
-* Hunter Hansen
-* Dallin Stevens
-* Todd Froisland
-* Adam Gardner
-* Matthew George
-* Amadeus Peterson
+# Team Members, Roles & Responsibilities
+Hunter Hansen (Full Stack Engineer)
+Dallin Stevens (Cheif Architect)
+* Make high-level architecture decisions and design how each piece of the project fits together
+* Review Back-End PRs
+Todd Froisland (Project Manager)
+Adam Gardner (Full Stack Engineer)
+Matthew George (Head of QA)
+Amadeus Peterson (Frontend Engineer)
