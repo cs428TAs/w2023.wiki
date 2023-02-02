@@ -13,7 +13,8 @@ Hunter Hansen (Full Stack Engineer)
 
 Dallin Stevens (Cheif Architect)
 * Make high-level architecture decisions and design how each piece of the project fits together
-* Review Back-End PRs
+* Review Back-end PRs prior to review by QA
+* Assist in backend development and front end as needed
 
 Todd Froisland (Project Manager)
 
