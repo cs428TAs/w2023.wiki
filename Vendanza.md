@@ -11,7 +11,7 @@ Alternatively, we could pivot the idea and move towards a platform for buying, s
 # Team Members, Roles & Responsibilities
 Hunter Hansen (Full Stack Engineer)
 
-Dallin Stevens (Cheif Architect)
+Dallin Stevens (Chief Architect)
 * Make high-level architecture decisions and design how each piece of the project fits together
 * Review Back-end PRs prior to review by QA
 * Assist in backend development and front end as needed
