@@ -12,7 +12,6 @@ I have tried selling my housing contract and I had so much trouble finding peopl
 * Rembrand P. Pardo
 * Josh Mann
 * Philip Richey
-* Caleb Hunt
 
  Chief Architect: Josh Mann
 
