@@ -18,9 +18,9 @@ As this has been done to death, documentation for the NES is very plentiful.
 
 # Members
 
-- Jake Hamzawi, Project Manager (HamSesh)
-- Michael Norris, Chief Architect (NotStanley4330)
-- Jonah Bateman, Engineer (Kahoot 3)
-- Cameron Clark, Engineer (Reason4Respawn)
-- PJ Rape, Engineer (ptrj96)
-- Jacob Rawlings, Engineer (Culker)
+- Jake Hamzawi (HamSesh), Project Manager 
+- Michael Norris (NotStanley4330), Chief Architect
+- Jonah Bateman (Kahoot 3), Engineer
+- Cameron Clark (Reason4Respawn), Engineer
+- PJ Rape (ptrj96), Engineer
+- Jacob Rawlings (Culker), Engineer
