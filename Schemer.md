@@ -13,3 +13,41 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 * Adam Ryan
 * Eric Spencer
 * Marcus Tracy
+
+## Org Chart
+![image](https://user-images.githubusercontent.com/77473043/216520618-7ff15339-3ac1-4a3f-8158-381e8c9bd4b2.png)
+
+## Team Roles and Responsibilities
+# Emma H
+Front-end Engineer
+* Front-end development with Vue JS framework
+* Implementing pages of the website using components and HTML
+* Text-editor development - linking Keywords in the text to Bio pages
+UX Designer
+* Figma Mock-ups for the look and flow of the website
+* Final say on UX design decisions
+# Eric Spencer
+Chief Architect
+* Final say on Software Design decisions
+* Coordinate between FE / BE development to make sure models are consistent
+* Merge and review changes on Github - handle version control
+* Communicate with PM about project progress and requirements
+* Working with BE engineers on how to store data
+# Marcus Tracy & Drew Moss
+Back-end Engineer
+* Discovering the best method for saving data in the database
+* Database design - best representation for models
+* Developing back-end controllers to handle front-end requests for:
+** Fetching data for a Character or Setting (entity)
+** Saving changes to the text
+# Jake Christensen
+Full-stack Engineer - Bridging FE/BE
+* Discovering how to send JavaScript requests to the backend
+* Verifying requests and responses are correct and consistent
+# Adam Ryan
+Project Manager
+* Manage communication across FE / BE development
+* Forecast which tasks need to be done first
+* Coordinate with Chief architect for design
+* Keep team on track for MVP
+
