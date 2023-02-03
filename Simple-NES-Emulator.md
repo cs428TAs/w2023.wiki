@@ -1,9 +1,5 @@
 ![NES](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/2880px-NES-Console-Set.jpg)
 
-# Simple NES Emulator
-
-Emulates NES hardware to run software intended for use with the original Nintendo Entertainment System.
-
 ## Overview
 
 For those not familiar with software emulation, an emulator is anything that allows programs and software written for some specific piece of hardware to work on another. An NES emulator seeks to perform all the various hardware functions that the original Nintendo Entertainment System does when a Read-Only Memory cartridge (ROM) is loaded, thereby allowing old games to run on virtually any hardware. This is done completely in software.
