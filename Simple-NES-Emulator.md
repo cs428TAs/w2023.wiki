@@ -21,6 +21,6 @@ As this has been done to death, documentation for the NES is very plentiful.
 - Jake Hamzawi
 - Jonah Bateman
 - Cameron Clark
-- Patrick Rape
+- PJ Rape
 - Michael Norris
 - Jacob Rawlings
