@@ -18,9 +18,9 @@ As this has been done to death, documentation for the NES is very plentiful.
 
 # Members
 
-- Jake Hamzawi
-- Jonah Bateman
-- Cameron Clark
-- PJ Rape
-- Michael Norris
-- Jacob Rawlings
+- Jake Hamzawi (HamSesh)
+- Jonah Bateman (Kahoot 3)
+- Cameron Clark (Reason4Respawn)
+- Patrick Rape (ptrj96)
+- Michael Norris (NotStanley4330)
+- Jacob Rawlings (Culker)
