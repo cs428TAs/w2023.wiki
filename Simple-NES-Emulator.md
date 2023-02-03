@@ -20,6 +20,9 @@ As this has been done to death, documentation for the NES is very plentiful.
 
 - [Status Report #1 (February 4)](https://docs.google.com/spreadsheets/d/1hxnfTj0YZOPz8qNJPWzCnc8cryRi1L6h/edit?usp=sharing&ouid=108559795662803254666&rtpof=true&sd=true)
 
+## Org Chart
+![NESOrgChart](https://user-images.githubusercontent.com/70494797/216732287-b8248b09-2edd-4a6f-bc0b-6b3dca0dfb67.jpeg)
+
 ## Members
 
 - Jake Hamzawi (HamSesh), Project Manager 
