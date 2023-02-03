@@ -21,6 +21,6 @@ As this has been done to death, documentation for the NES is very plentiful.
 - Jake Hamzawi (HamSesh)
 - Jonah Bateman (Kahoot 3)
 - Cameron Clark (Reason4Respawn)
-- Patrick Rape (ptrj96)
+- PJ Rape (ptrj96)
 - Michael Norris (NotStanley4330)
 - Jacob Rawlings (Culker)
