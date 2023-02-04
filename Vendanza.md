@@ -9,6 +9,7 @@ Alternatively, we could pivot the idea and move towards a platform for buying, s
 - AWS w/ Node.js for the backend
 - Github repos for collaboration
 - Jira for project management: https://vendanza.atlassian.net/jira/software/projects/C4/boards/1/roadmap
+- Figma for design mockup: https://www.figma.com/file/apb6OihDfcm0FM1dUxLL3z/Vendanza?node-id=0%3A1&t=ay4O7y1tPvdLgNIJ-0
 
 # Team Members, Roles & Responsibilities
 Hunter Hansen (Full Stack Engineer)
