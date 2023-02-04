@@ -31,11 +31,9 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 - Android app for client
 
 ## ORG CHART
-<p align="center"
-   <img src="https://user-images.githubusercontent.com/60210286/216792758-900873e1-fbe7-472a-8df0-27a4a5cf98e7.png"
-    width="400" 
-    height="300">
-</p>
+<img src="https://user-images.githubusercontent.com/60210286/216792758-900873e1-fbe7-472a-8df0-27a4a5cf98e7.png"
+ width="400" 
+ height="300">
 
 
 ## Architecture
