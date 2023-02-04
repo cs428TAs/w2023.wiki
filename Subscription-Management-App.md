@@ -14,10 +14,10 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Push notifications from the back-end to the app when they need to be notified.
 
 # Organization Chart:
- [Organization Chart and Roles]()
+[Organization Chart and Roles](https://github.com/cs428TAs/w2023/files/10609603/SM-responsiblities.pdf)
 
 # Status Reports:
-[Status Report #1 feb-4-2023]()
+[Status Report #1 feb-4-2023](https://github.com/cs428TAs/w2023/files/10609605/status-report-feb-4.xlsx)
 
 # Deliverables:
 
