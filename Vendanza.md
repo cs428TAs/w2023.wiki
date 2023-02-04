@@ -29,6 +29,10 @@ Todd Froisland (Project Manager)
 * Work with team members to provide needed and reasonable resources and permissions.
 
 Adam Gardner (Full Stack Engineer)
+* Study the architectural decisions made by the Architect to make sure understanding in vision align
+* Learn the chosen stack and how it fits together.
+* Contribute to code weekly
+* Fill in where ever needed. 
 
 Matthew George (Head of QA)
 * Review all pull requests for functionality and coding style adherence
