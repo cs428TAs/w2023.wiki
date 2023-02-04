@@ -20,6 +20,7 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 
 ## Deliverable #2 - Organization Chart
 - Org chart [here](https://docs.google.com/presentation/d/121EDO3i7ua_ces97EC8MinsQPvbBdXJvOAVQRmkamuU/edit?usp=sharing)
+
 - Roles and responsibilities [here](https://docs.google.com/document/d/1hhhgQTnQiZAuMU9LB7eFM49o2b7OuThifeNh6H6uMIk/edit?usp=sharing)
 
 # Status Reports
