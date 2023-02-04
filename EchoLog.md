@@ -15,3 +15,38 @@ Proposed by Ryan Ogden
 # Org Chart
 ![image](https://user-images.githubusercontent.com/20428710/216782676-0444b6b1-ba2a-4fc4-8bf3-a25f7337eacf.png)
 
+# Roles & Responsibilities
+### Project Manager
+_Ryan Ogden_
+* Task Management
+* Fill the Trello board with tasks
+* Assign tasks to team members
+* Follow-up with team members for task completion
+* Organize meetings for team coordination
+* Determine project objectives
+
+### Chief Architect
+_Megan Dahl_
+* Control the stack
+* Structure backend
+* Manage Git repository
+* Facilitate code reviews
+
+### Chief Marketing Officer
+_Justin McKeen_
+* Develop surveys for market research
+* Determine target market
+* Find and utilize marketing channels
+
+### UX Visionary
+_Emily Teng_
+* Enforce data driven design
+* Design prototypes
+* Conduct usability testing
+
+### Functionality Shaman/Platform Sultan/App Space Prophet
+_Cori Nally, Jacob Munyan, Ethan Payne_
+* Implement features
+* Conduct code reviews
+* Coordinate between UX, project manager, and architect
+
