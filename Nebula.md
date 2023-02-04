@@ -19,7 +19,7 @@ I have tried selling my housing contract and I had so much trouble finding peopl
 
 # Deliverables:
 [Org chart and responsabilities.pdf](https://github.com/cs428TAs/w2023/files/10609786/Org.chart.and.responsabilities.pdf){:target="_blank"}
-
+<a href="https://github.com/cs428TAs/w2023/files/10609786/Org.chart.and.responsabilities.pdf" target="_blank">Org chart and responsabilities.pdf</a>
 # Status Report
 * 
 
