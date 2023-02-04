@@ -17,6 +17,10 @@ Dallin Stevens (Chief Architect)
 * Assist in backend development and front end as needed
 
 Todd Froisland (Project Manager)
+* Gather project requirements and present them to the team for review and decision-making.
+* Coordinate project efforts and report project progress to stakeholders.
+* Assist in development initiatives on the frontend and backend (backend as needed).
+* Work with team members to provide needed and reasonable resources and permissions.
 
 Adam Gardner (Full Stack Engineer)
 
