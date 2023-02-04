@@ -34,6 +34,8 @@ Amadeus Peterson (Frontend Engineer)
 * Call api endpoints to display user data on the website
 * Develop QA tests to make sure all pages are working
 
+# Org Chart
+
 ![Org Chart (1)](https://user-images.githubusercontent.com/47708000/216752524-909ccf9f-bc88-49b3-87cf-d2ed28969c48.png)
 
 # Status Reports
