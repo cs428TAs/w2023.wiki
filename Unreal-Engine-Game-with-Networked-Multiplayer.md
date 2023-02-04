@@ -17,4 +17,11 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 - Jeffrey Arnold
 
 
+# Deliverables
+
+## Deliverable #1 - Team Organization
+- Org chart here
+- Roles and responsibilities here
+
+
 # Status Reports
