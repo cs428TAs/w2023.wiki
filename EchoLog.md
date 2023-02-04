@@ -50,3 +50,6 @@ _Cori Nally, Jacob Munyan, Ethan Payne_
 * Conduct code reviews
 * Coordinate between UX, project manager, and architect
 
+# Status Reports
+[StatusReport01](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EXLksidKGtFHmQcKaP_bCD0BTVJkNfTstM3L4clns6ZSIA?e=rkZMSy)
+
