@@ -50,3 +50,5 @@ Responsibilities:
 ![Org chart. Everyone talks to everyone!](https://github.com/CalebJohnHunt/hangnail/blob/main/for_school/orgchart.png?raw=true)
 
 # Status Reports
+
+All status reports [found here](https://docs.google.com/spreadsheets/d/1xm6vrNCZvvOH6orKyEjeW9V3tTVTbo6A7lEnitXIPeQ/edit?usp=sharing).
