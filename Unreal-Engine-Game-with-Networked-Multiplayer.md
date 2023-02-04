@@ -7,7 +7,9 @@ Some easy go to games could be some kind of shooter or brawler. Or we could do a
 ## Initial Idea
 A simple fighting game where you have 2 minutes to customize your fighter. You can balance attack, defense, speed or something like that. And maybe choose either a sword or gun. And then a special item like a jet pack, invisibility device, or grenades. This can scale up to any number of players to help focus on networking techniques.
 
-# Team Members
+# Deliverables
+
+## Deliverable #1 - Team Members
 - Westen Masterson
 - John Stout
 - Carolynn Chang
@@ -16,13 +18,11 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 - Andrew Winsborrow
 - Jeffrey Arnold
 
-
-# Deliverables
-
-## Deliverable #1 - Team Organization
+## Deliverable #2 - Organization Chart
 - Org chart [here](https://docs.google.com/presentation/d/121EDO3i7ua_ces97EC8MinsQPvbBdXJvOAVQRmkamuU/edit?usp=sharing)
 - Roles and responsibilities [here](https://docs.google.com/document/d/1hhhgQTnQiZAuMU9LB7eFM49o2b7OuThifeNh6H6uMIk/edit?usp=sharing)
 
-
 # Status Reports
+Status Report 01
+
 ![image](https://user-images.githubusercontent.com/89810715/216792750-4a649b7a-7c40-491d-96e4-2becb8adb582.png)
