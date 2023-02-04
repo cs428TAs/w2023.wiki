@@ -23,3 +23,6 @@ Adam Gardner (Full Stack Engineer)
 Matthew George (Head of QA)
 
 Amadeus Peterson (Frontend Engineer)
+
+![Org Chart](https://user-images.githubusercontent.com/47708000/216751888-a79df2ef-3bf2-4888-a99a-5a4eca1f96e2.png)
+
