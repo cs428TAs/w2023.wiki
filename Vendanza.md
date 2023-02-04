@@ -30,6 +30,9 @@ Matthew George (Head of QA)
 * Work with end users to identify bugs and key gaps in functionality
 
 Amadeus Peterson (Frontend Engineer)
+* Create a visually appealing front end with an intuitive page flow
+* Call api endpoints to display user data on the website
+* Develop QA tests to make sure all pages are working
 
 ![Org Chart (1)](https://user-images.githubusercontent.com/47708000/216752524-909ccf9f-bc88-49b3-87cf-d2ed28969c48.png)
 
