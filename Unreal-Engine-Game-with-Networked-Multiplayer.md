@@ -25,3 +25,4 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 
 
 # Status Reports
+![image](https://user-images.githubusercontent.com/89810715/216792750-4a649b7a-7c40-491d-96e4-2becb8adb582.png)
