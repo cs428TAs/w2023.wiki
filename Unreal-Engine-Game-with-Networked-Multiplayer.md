@@ -23,7 +23,14 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 
 <img src="https://user-images.githubusercontent.com/64574457/216793422-63301d3a-f7bc-4156-bd6f-7332f16be808.jpg" width="75%"/>
 
-- Roles and responsibilities [here](https://docs.google.com/document/d/1hhhgQTnQiZAuMU9LB7eFM49o2b7OuThifeNh6H6uMIk/edit?usp=sharing)
+| Role | Person | Responsibility |
+| ---  | ---    | ---            |
+| Project Manager | Nathan Burnett | Makes sure project is on track and assign tasks, helps either on the front end or back end depending on the project's needs. |
+| Project Architect | Colby Weber | Ensures that the software is consistent for the whole project, designs both front and back end communication, leads in design decisions to allow for easy future linking of both ends of the software. |
+| Project UI Designer | Nick McMurdie | Chief Designer for the front end of the project handling UI, webpage design, and all necessary assets. |
+| Project Back end Programmers | Tanner Ellison & Helaman Lee | Chief Designers for the back end of the project handling game logic, server logic, and the game engine. |
+| Project File Organizer & Asset Creator | Jake Edvenson | Design front end assets and compile weekly deliverables for the team, manage the github wiki page, assist front end development where needed. |
+
 
 
 # Status Reports
