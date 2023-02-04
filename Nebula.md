@@ -2,8 +2,7 @@
 PROPOSED BY: Rembrand Paul Pardo
 
 Nebula, a place where contracts go to die and be born again. 
-This is a serious project. People need this app. There is not a lot of solutions for this problem that hundreds of students have to deal with. 
-I have tried selling my housing contract and I had so much trouble finding people. There are Facebook groups and I think there is a website but I think it would be fun to create an app to sell and buy contracts. We will use Blazor Web Assembly with .NET MAUI, so it can be a website and native application.
+Nebula is a visionary project that aims to solve the persistent problem of selling/buying housing contracts faced by college students every year. By developing a web and mobile platform specifically tailored to the needs of this demographic, Nebula intends to make the process of buying and selling housing contracts effortless and efficient. The platform will offer a comprehensive, user-friendly solution that streamlines the housing search process and gives students the power to make informed decisions about their living arrangements. With a robust database of listings, including comprehensive information on location, amenities, social life, and more, Nebula aspires to be the ultimate destination for students looking for a comfortable, affordable, and convenient home away from home.
 
 
 
