@@ -36,3 +36,6 @@ Amadeus Peterson (Frontend Engineer)
 
 ![Org Chart (1)](https://user-images.githubusercontent.com/47708000/216752524-909ccf9f-bc88-49b3-87cf-d2ed28969c48.png)
 
+# Status Reports
+https://docs.google.com/spreadsheets/d/1urWtR8EJ6k1iqPkZkYJabqymJfTrHLEY5E0WjQ3UYEA/edit?usp=sharing
+
