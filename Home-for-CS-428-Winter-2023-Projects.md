@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
  6  |   [[Pantry (Recipe Finder)]]                      |              7
  7  |   [[Schemer]]                                     | 
  8  |   [[Simple NES Emulator]]                         |
- 9  |   [[Vendanza]]             |   
+ 9  |   [[Vendanza]]             |                                     6
  10 |   [[The Famous Snake Tron For the Win]]                      |             7       
  11 |   [[Subscription Management App]]                 |             5
  12 | [[Unreal Engine Game with Networked Multiplayer]] |             7
