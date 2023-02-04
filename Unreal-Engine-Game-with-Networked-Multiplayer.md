@@ -27,7 +27,7 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 
 | Role | Person | Responsibility |
 | ---  | ---    | ---            |
-| Project Manager | John Stout | Unifies team with the game vision, creates project specifications and delivery deadlines, tracks project status, helps with programming when available. |
+| Project Manager | John Stout | Unifies team with the game vision. Creates project specifications and delivery deadlines. Tracks project status. Helps with programming when available. |
 | Chief Architect | Westen Masterson | Responsible for consistency and extensibility of game and networking architecture. Works with Project Manager and Game Designer to define project requirements and feasibility. Helps with programming when available.  |
 | Matrix Surfer / Networking Programmer | Nathan Larsen, Andrew Winsborrow | Responsible for networking and server architecture and replicating game state between agents. Works with Architect to create extensible and performant gameplay. |
 | Game Designer | Carolynn Chang | Defines game vision and design, gameplay feature and other ideation. Helps with gameplay programming. |
