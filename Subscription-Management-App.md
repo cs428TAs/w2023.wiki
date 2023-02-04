@@ -13,6 +13,14 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * A way to calculate and update costs as the subscriptions are renewed and re-billed.
 * Push notifications from the back-end to the app when they need to be notified.
 
+# Organization Chart:
+ [Organization Chart and Roles]()
+
+# Status Reports:
+[Status Report #1 feb-4-2023]()
+
+# Deliverables:
+
 # Group Members:
 * Kurumi Asano
 * Seungyoul Baek
