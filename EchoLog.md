@@ -12,4 +12,6 @@ Proposed by Ryan Ogden
 * Ethan Payne
 * Emily Teng
 
-# Deliverables
+# Org Chart
+![image](https://user-images.githubusercontent.com/20428710/216782676-0444b6b1-ba2a-4fc4-8bf3-a25f7337eacf.png)
+
