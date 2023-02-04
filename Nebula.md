@@ -21,7 +21,7 @@ I have tried selling my housing contract and I had so much trouble finding peopl
 <a href="https://github.com/cs428TAs/w2023/files/10609786/Org.chart.and.responsabilities.pdf" target="_blank">Org chart and responsabilities.pdf</a>
 
 
-# Status Report 
-*[status_report_1.xlsx](https://github.com/cs428TAs/w2023/files/10609800/status_report_1.xlsx)
+# Status Reports 
+* [Status Report - 02/04/23](https://github.com/cs428TAs/w2023/files/10609800/status_report_1.xlsx)
 
 
