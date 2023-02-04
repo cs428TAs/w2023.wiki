@@ -8,6 +8,7 @@ Alternatively, we could pivot the idea and move towards a platform for buying, s
 - React for the frontend
 - AWS w/ Node.js for the backend
 - Github repos for collaboration
+- Jira for project management: https://vendanza.atlassian.net/jira/software/projects/C4/boards/1/roadmap
 
 # Team Members, Roles & Responsibilities
 Hunter Hansen (Full Stack Engineer)
