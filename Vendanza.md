@@ -25,6 +25,9 @@ Todd Froisland (Project Manager)
 Adam Gardner (Full Stack Engineer)
 
 Matthew George (Head of QA)
+* Review all pull requests for functionality and coding style adherence
+* Create real use test cases for in depth QA
+* Work with end users to identify bugs and key gaps in functionality
 
 Amadeus Peterson (Frontend Engineer)
 
