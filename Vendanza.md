@@ -13,6 +13,9 @@ Alternatively, we could pivot the idea and move towards a platform for buying, s
 
 # Team Members, Roles & Responsibilities
 Hunter Hansen (Full Stack Engineer)
+* Contribute to the code base weekly
+* Fill in the gaps that our team needs
+* QA Tester/Backend Developer
 
 Dallin Stevens (Chief Architect)
 * Make high-level architecture decisions and design how each piece of the project fits together
