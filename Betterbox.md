@@ -12,6 +12,8 @@ This project is a mobile application that allows users to rate and give opinions
 
 ## Repository
 [https://gitlab.com/betterbox](https://gitlab.com/betterbox)
+## Orginization
+[Organization Chart.pdf](https://github.com/cs428TAs/w2023/files/10593608/Organization.Chart.pdf)
 
 ## Tech Stack
 
