@@ -11,3 +11,5 @@ Proposed by Ryan Ogden
 * Cori Nally
 * Ethan Payne
 * Emily Teng
+
+# Deliverables
