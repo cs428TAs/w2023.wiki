@@ -15,3 +15,6 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 - Nathan Larsen
 - Andrew Winsborrow
 - Jeffrey Arnold
+
+
+# Status Reports
