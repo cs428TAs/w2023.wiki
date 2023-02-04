@@ -23,14 +23,18 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 
 <img src="https://user-images.githubusercontent.com/64574457/216793422-63301d3a-f7bc-4156-bd6f-7332f16be808.jpg" width="75%"/>
 
+- Roles and Responsibilities
+
 | Role | Person | Responsibility |
 | ---  | ---    | ---            |
-| Project Manager | Nathan Burnett | Makes sure project is on track and assign tasks, helps either on the front end or back end depending on the project's needs. |
-| Project Architect | Colby Weber | Ensures that the software is consistent for the whole project, designs both front and back end communication, leads in design decisions to allow for easy future linking of both ends of the software. |
-| Project UI Designer | Nick McMurdie | Chief Designer for the front end of the project handling UI, webpage design, and all necessary assets. |
-| Project Back end Programmers | Tanner Ellison & Helaman Lee | Chief Designers for the back end of the project handling game logic, server logic, and the game engine. |
-| Project File Organizer & Asset Creator | Jake Edvenson | Design front end assets and compile weekly deliverables for the team, manage the github wiki page, assist front end development where needed. |
-
+| Project Manager | John Stout | Unifies team with the game vision, creates project specifications and delivery deadlines, tracks project status, helps with programming when available. |
+| Chief Architect | Westen Masterson | Responsible for consistency and extensibility of game and networking architecture. Works with Project Manager and Game Designer to define project requirements and feasibility. Helps with programming when available.  |
+| Matrix Surfer / Networking Programmer | Nathan Larsen, Andrew Winsborrow | Responsible for networking and server architecture and replicating game state between agents. Works with Architect to create extensible and performant gameplay. |
+| Game Designer | Carolynn Chang | Defines game vision and design, gameplay feature and other ideation. Helps with gameplay programming. |
+| UI Designer | Connor Pemberton | Designs assets and UI for the game. Works with Game Designer to create menus and lobbies for the game. Helps with gameplay programming when available. |
+| Sound Designer | Carolynn Chang | Implements audio interfacing for the game and associated assets. |
+| Level Designer | Jeffrey Arnold | Responsible for level/environment creation and environmental interactions. |
+| Quality Assurance | Carolynn Chang | Ensures gameplay matches with specifications and vision of the game. Tests gameplay and reports bugs and works with Project Manager on a plan to get those resolved. |
 
 
 # Status Reports
