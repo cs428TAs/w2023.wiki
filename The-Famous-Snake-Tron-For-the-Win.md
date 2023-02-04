@@ -22,11 +22,18 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 ### Cool Stuff To Add/Stretch Goals
 - 3-4 players
 - Movable map, barriers
-- Multiple fruits and/or powerups
+- Multiple fruits and/or power-ups
 - Lighting bolt makes you go faster
 - Different Backgrounds
 - AI opponent (If we really need extra stuff)
 - Additional 2-player game modes (solving puzzles. Call it fire snake and water.. snake)
 - Enhanced Graphics for snakes, fruit, and barriers
 - Android app for client
+
+## ORG CHART
+
+![Uploading image.png…]()
+
+## Architecture
+#### High-Level Architecture Diagram:
 
