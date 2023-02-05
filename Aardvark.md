@@ -13,15 +13,6 @@ Proposed by: Dallin Bowie
 ## Organization Chart
 ![Org Chart](https://github.com/rbstrauss98/aardvark/blob/main/Org%20Chart%20Aardvark.jpg)
 
-## Interested
-
-* Jonah Bateman
-* Dallan Adamson
-* Colby Lyman
-* Jeremy Payne
-* Jared Canizales
-* Ren Strauss
-
 ## Team Members
 
 * Dallin Bowie
