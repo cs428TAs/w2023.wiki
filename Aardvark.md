@@ -22,3 +22,6 @@ Proposed by: Dallin Bowie
 * Jared Wilson
 * Dallan Adamson
 * Colby Lyman
+
+# Status Reports
+[StatusReport01](https://github.com/rbstrauss98/aardvark/blob/main/Aardvark%20report%20(1).xlsx)
