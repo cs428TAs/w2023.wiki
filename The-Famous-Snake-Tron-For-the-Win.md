@@ -42,5 +42,5 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 <img src="https://user-images.githubusercontent.com/60210286/216793160-9d4f58d0-1cc0-43fd-be0c-6ffcdf93895d.png">
 
 ## Status Reports
-# Status Report 1
+# Status Report Week 1
 ![image](https://user-images.githubusercontent.com/60210286/216808678-a913609d-93c9-4a6a-bcf3-04d6bb940b14.png)
