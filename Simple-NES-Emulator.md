@@ -23,6 +23,29 @@ As this has been done to death, documentation for the NES is very plentiful.
 ## Org Chart
 ![NESOrgChart](https://user-images.githubusercontent.com/70494797/216732287-b8248b09-2edd-4a6f-bc0b-6b3dca0dfb67.jpeg)
 
+## Roles and Responsibilities
+
+### Project Manager
+
+- Together with the chief architect, maintains a reasonable schedule to keep the project on track
+- Decides project scope and acceptance criteria
+- Delineates tasks between team members
+- Records team's progress in weekly status reports
+
+### Chief Architect
+
+- Maintains a bird's eye view of the overall architecture
+- Is the expert in general NES system behavior
+- Informs the project manager on cost estimates for various tasks and engineer progress
+- Assists in linking together disparate parts of the system
+- Reports to Project Manager regarding project scope
+
+### Engineer
+
+- Gain knowledge in a specific area of NES hardware (CPU, PPU, I/O, ROM management, etc.)
+- Divided among teams according to project needs
+- Report to Chief Architect regarding functionality and integration
+
 ## Members
 
 - Jake Hamzawi (HamSesh), Project Manager 
