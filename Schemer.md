@@ -3,7 +3,7 @@
 Jacob Christensen, Emma Harrington, Drew Moss, Adam Ryan, Eric Spencer, Marcus Tracy
 
 ## Status Reports
-
+[Schemer Status Report 2.4.23.xlsx](https://github.com/cs428TAs/w2023/files/10610124/Schemer.Status.Report.2.4.23.xlsx)
 
 ## Project Description
 Build a website that helps authors of Fiction novels organize their plots, characters, and settings. 
