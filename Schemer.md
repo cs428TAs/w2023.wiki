@@ -1,6 +1,10 @@
 # Schemer – A tool for Fiction writers
 ### Team Members
 Jacob Christensen, Emma Harrington, Drew Moss, Adam Ryan, Eric Spencer, Marcus Tracy
+
+## Status Reports
+
+
 ## Project Description
 Build a website that helps authors of Fiction novels organize their plots, characters, and settings. 
 
