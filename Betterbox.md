@@ -3,21 +3,41 @@ This project is a mobile application that allows users to rate and give opinions
 
 ## Project Members & Roles
 
-* Conner Hammond - Project Manager
-* Lance Meurs - Chief Architect
-* Dallin Huff - CI/CD+DevOps Specialist & Developer
+* Conner Hammond - Project Manager & Developer (Backend Emphasis)
+* Lance Meurs - Chief Architect & Developer (Frontend Emphasis)
+* Dallin Huff - CI/CD+DevOps Specialist & Developer (Backend Emphasis)
 * Austin Reid - UX Specialist & Developer
-* Austin McKamey - Developer
-* Kate Gammon - Developer
+* Austin McKamey - Developer (Frontend Emphasis)
+* Kate Gammon - UX Specialist & Developer (Frontend Emphasis)
 
 ## Repository
 [https://gitlab.com/betterbox](https://gitlab.com/betterbox)
-## Orginization
+
+## Organization
 [Organization Chart.pdf](https://github.com/cs428TAs/w2023/files/10593608/Organization.Chart.pdf)
 ![Screen Shot 2023-02-03 at 6 15 23 PM](https://user-images.githubusercontent.com/77423546/216737514-59812bfb-f3c1-481f-9fda-fe5ec4bb56b1.png)
 
+### Roles Descriptions
+
+##### Project Manager
+Responsible for managing team schedule and reporting status & deliverables.
+
+##### Chief Architect
+Responsible for overall architectural design, tech stack decisions, and enforcing team & industry best practices.
+
+##### UX Specialist
+Responsible for designing and validating the user experience & interface, as well as communicating with developers to ensure use cases are covered.
+
+##### DevOps Specialist
+Responsible for overseeing the development environment & smooth deployment.
+
+##### Developer
+* Backend: responsible primarily for implementing the DB & public-facing REST API for use by the app
+* Frontend: responsible primarily for implementing the mobile application to interface with the API
+
+
 ## Week 1 status report
-[Satus report 1.xlsx](https://github.com/cs428TAs/w2023/files/10593702/Satus.report.1.xlsx)
+[Status report 1.xlsx](https://github.com/cs428TAs/w2023/files/10593702/Satus.report.1.xlsx)
 
 ## Tech Stack
 
