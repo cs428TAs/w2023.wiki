@@ -6,6 +6,8 @@
 
 [#2: Organization Chart](#2-Organization-Chart)
 
+[#3: Requirements Document](#3-Requirements-Document)
+
 ## [Status Reports](#Status-Reports-1)
 
 [#1: 2/4/2023](#242023)
@@ -37,6 +39,44 @@
 | Project UI Designer | Nick McMurdie | Chief Designer for the front end of the project handling UI, webpage design, and all necessary assets. |
 | Project Back end Programmers | Tanner Ellison & Helaman Lee | Chief Designers for the back end of the project handling game logic, server logic, and the game engine. |
 | Project File Organizer & Asset Creator | Jake Edvenson | Design front end assets and compile weekly deliverables for the team, manage the github wiki page, assist front end development where needed. |
+
+## #3 Requirements Document
+
+[Quoridor Requirements.docx](https://github.com/cs428TAs/w2023/files/10669418/Quoridor.Requirements.docx)
+
+**Prototype Demo Requirements (3/6/2023)**
+
+* Functioning Front-End Webpage
+  * HTML/Javascript coded game-board w/ custom game piece assets (players, walls)
+  * Reacts based upon dragging/dropping assets & encodes results in JSON format
+  * Communicates with a server via JSON parsing/encoding
+
+* Functioning Back-End Engine
+  * Handles all game logic for 2 players
+  * Keeps track of walls, player locations, movements, illegal actions, score, etc.
+  * Communicates with server via JSON parsing/encoding
+
+* Functioning Server
+  * Stores data in JSON format
+  * Acts as middle-ground between Game Engine & Webpage
+  * Allows multiple players at once
+
+**Work-In-Progress Requirements (3/27/2023)**
+
+* Online Multiplayer
+  * Communication accomplished through server
+
+* Asset Customization
+  * Customizable game boards, player icons, etc.
+
+**Final Demo Requirements (4/17/2023)**
+
+* 4-Player Multiplayer
+  * Allows up to 4 players to play against each other at once
+
+* Scoreboard
+  * Keeps track of player who has won the most matches
+
 
 # Status Reports
 ## [2/4/2023](https://github.com/cs428TAs/w2023/files/10572900/CS428.weekly.status.2-2-2023.xlsx)
