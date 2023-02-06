@@ -14,6 +14,9 @@ https://github.com/Paytonjhall/Pantry-
 
 ![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/01e0d372bfa44ff9fc4782958d696e2772bce72e/Org%20Chart.jpeg)
 
+## Project Requirements
+![Project Requirements](https://docs.google.com/document/d/1GLdKpnPQyUrAsMBv9LZtvNxV1zwvi-XmbR2E3ZyGPZk/edit)
+
 
 ## Tech Stack
 
