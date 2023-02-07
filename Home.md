@@ -28,7 +28,6 @@ After the deadline for proposals are in, students will put their names on lists 
 14  | [[Schemer]]                                       | 14
 16  | [[Unity Game]]                                    | 7
 19  | [[Betterbox]]                                     | 8
-23  | [[Cross Platform Playlist Sharing App]]           | 9
 24  | [[Subscription Management App]]                   | 17
 25  | [[Unreal Engine Game with Networked Multiplayer]] | 10
 26  | [[OpenGL Basic Game Engine]]                      | 6
