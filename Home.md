@@ -35,7 +35,5 @@ After the deadline for proposals are in, students will put their names on lists 
 31  | [[Vendanza]]               | 7
 33  | [[Simple NES Emulator]]                           | 6
 34  | [[Aardvark]]                                      | 5
-36  | [ClerkX](https://github.com/cs428TAs/w2023/wiki/ClerkX:-AI-receptionist) | 1
-37  | [Appducer](https://github.com/cs428TAs/w2023/wiki/APPducer:-A-website-that-creates-apps-for-small-businesses) | 2
 38  | [Nebula](https://github.com/cs428TAs/w2023/wiki/Nebula:-App-to-sell-and-buy-housing-contracts) | 9
 39  | [The Famous Snake Tron For the Win](https://github.com/cs428TAs/w2023/wiki/The-Famous-Snake-Tron-For-the-Win) | 7
