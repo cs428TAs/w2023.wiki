@@ -23,16 +23,14 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of members
 ----|---------------------------------------------------|----------------------------
 1   | [[Quoridor]]                                      | 6
-8   | [r/place](https://github.com/cs428TAs/w2023/wiki/r-place) | 5
+8   | [r/place](https://github.com/cs428TAs/w2023/wiki/r-place) | 4
 10  | [[EchoLog]]: Audio Journaling App                 | 7
-14  | [[Schemer]]                                       | 14
-16  | [[Unity Game]]                                    | 7
-19  | [[Betterbox]]                                     | 8
-24  | [[Subscription Management App]]                   | 17
-25  | [[Unreal Engine Game with Networked Multiplayer]] | 10
-26  | [[OpenGL Basic Game Engine]]                      | 6
-31  | [[Vendanza]]               | 7
+14  | [[Schemer]]                                       | 6
+19  | [[Betterbox]]                                     | 6
+24  | [[Subscription Management App]]                   | 5
+25  | [[Unreal Engine Game with Networked Multiplayer]] | 7
+31  | [[Vendanza]]               | 6
 33  | [[Simple NES Emulator]]                           | 6
-34  | [[Aardvark]]                                      | 5
-38  | [Nebula](https://github.com/cs428TAs/w2023/wiki/Nebula:-App-to-sell-and-buy-housing-contracts) | 9
+34  | [[Aardvark]]                                      | 7
+38  | [Nebula](https://github.com/cs428TAs/w2023/wiki/Nebula) | 3
 39  | [The Famous Snake Tron For the Win](https://github.com/cs428TAs/w2023/wiki/The-Famous-Snake-Tron-For-the-Win) | 7
