@@ -50,6 +50,13 @@ _Cori Nally, Jacob Munyan, Ethan Payne_
 * Conduct code reviews
 * Coordinate between UX, project manager, and architect
 
+# Requirements
+* Access the device's microphone and record the users voice
+* Store recordings with key metrics such as a name, emotions, and tags
+* Search for recordings by name, emotion, or tag
+* Show emotional trends
+* Customize emotion icons, colors, and names
+
 # Status Reports
 [StatusReport01](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EXLksidKGtFHmQcKaP_bCD0BTVJkNfTstM3L4clns6ZSIA?e=rkZMSy)
 
