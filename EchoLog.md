@@ -51,7 +51,7 @@ _Cori Nally, Jacob Munyan, Ethan Payne_
 * Coordinate between UX, project manager, and architect
 
 # Requirements
-[see Project Requirements](https://docs.google.com/document/d/1A1AwEKDVSLGPzgkMzQRvtJVqmkwTSalCw1bZGgmO50I/edit?usp=sharing)
+see [Project Requirements](https://docs.google.com/document/d/1A1AwEKDVSLGPzgkMzQRvtJVqmkwTSalCw1bZGgmO50I/edit?usp=sharing)
 
 # Status Reports
 [StatusReport01](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EXLksidKGtFHmQcKaP_bCD0BTVJkNfTstM3L4clns6ZSIA?e=rkZMSy)
