@@ -8,6 +8,13 @@ Let's make it!
 
 # Team Members
 
++ Caleb Hunt
++ Jared Canizales
++ Justin Lapicola
++ Drew Bonnett
+
+# Roles and Responsibilities
+
 ### Project Manager
 Caleb Hunt
 
@@ -48,6 +55,10 @@ Responsibilities:
 ## Org Chart
 
 ![Org chart. Everyone talks to everyone!](https://github.com/CalebJohnHunt/hangnail/blob/main/for_school/orgchart.png?raw=true)
+
+# Requirements Document
+
+[Requirements Document](https://docs.google.com/document/d/1p8xLFlvBZaqwTZo3paR1ctXE5dZktc33EpUVbEhdM1k/edit?usp=sharing)
 
 # Status Reports
 
