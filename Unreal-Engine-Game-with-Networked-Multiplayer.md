@@ -38,6 +38,9 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 | Quality Assurance | Carolynn Chang | Ensures gameplay matches with specifications and vision of the game. Tests gameplay and reports bugs and works with Project Manager on a plan to get those resolved. |
 
 
+### Deliverable #3 - Project Requirements
+[Project Requirements](https://docs.google.com/document/d/1C7Tqyi9Jn4y6689kClyjezFgp2Vobj7ukUp3l-4jbhM/edit#heading=h.vun3vmkiotbx)
+
 # Status Reports
 Status Report 01
 
