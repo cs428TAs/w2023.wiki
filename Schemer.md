@@ -48,4 +48,7 @@ Project Manager
 * Coordinate with Chief architect for design
 * Keep team on track for MVP
 
+# Project Requirements
+https://docs.google.com/document/d/1nbCtUuAhij6mwy1ZGqzFQB1Upp7zr68KqJEHFjCcw_M/edit#
+
 ## Link to project wiki https://github.com/BYU-CS-428-Schemer/Schemer/wiki
