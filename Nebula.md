@@ -8,15 +8,10 @@ Nebula is a visionary project that aims to solve the persistent problem of selli
 
 # Members:
 
-* Rembrand P. Pardo
-* Josh Mann
-* Philip Richey
+* Josh Mann: Chief Architect
+* Philip Richey: UX Architect
+* Rembrand P. Pardo: Project Manager
 
- Chief Architect: Josh Mann
-
- UX Architect: Philip Richey
-
- Project Manager: Rembrand P. Pardo
 
 # Deliverables:
 * <a href="https://github.com/cs428TAs/w2023/files/10609786/Org.chart.and.responsabilities.pdf" target="_blank">Org chart and responsabilities.pdf</a>
