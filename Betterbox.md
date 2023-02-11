@@ -16,7 +16,8 @@ This project is a mobile application that allows users to rate and give opinions
 ## Organization
 [Organization Chart.pdf](https://github.com/cs428TAs/w2023/files/10593608/Organization.Chart.pdf)
 ![Screen Shot 2023-02-03 at 6 15 23 PM](https://user-images.githubusercontent.com/77423546/216737514-59812bfb-f3c1-481f-9fda-fe5ec4bb56b1.png)
-
+## Requirements
+[Requirements](https://docs.google.com/document/d/1YS_3KjgzpBFPR9GNQzudHwjKXJUJ32eBHUse7gnxGJ8/edit?usp=sharing)
 ### Roles Descriptions
 
 ##### Project Manager
@@ -38,6 +39,8 @@ Responsible for overseeing the development environment & smooth deployment.
 
 ## Week 1 status report
 [Status report 1.xlsx](https://github.com/cs428TAs/w2023/files/10593702/Satus.report.1.xlsx)
+[Satus report 2.xlsx](https://github.com/cs428TAs/w2023/files/10714697/Satus.report.2.xlsx)
+
 
 ## Tech Stack
 
