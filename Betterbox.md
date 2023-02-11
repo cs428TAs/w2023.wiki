@@ -39,6 +39,7 @@ Responsible for overseeing the development environment & smooth deployment.
 
 ## Week 1 status report
 [Status report 1.xlsx](https://github.com/cs428TAs/w2023/files/10593702/Satus.report.1.xlsx)
+
 [Satus report 2.xlsx](https://github.com/cs428TAs/w2023/files/10714697/Satus.report.2.xlsx)
 
 
