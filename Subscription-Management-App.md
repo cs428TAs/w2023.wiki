@@ -24,6 +24,7 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 [Status Report #2 feb-11-2023](https://docs.google.com/spreadsheets/d/1wHHnecRMHA_rMn5fZDrSyUFL7_Pvl-aEhG4LZ0-SzM0/edit#gid=0)
 
 # Deliverables:
+[Deliverable 3: Project Requirements](https://docs.google.com/document/d/1rmLuLocsQ9oJi525nsQ60r_Kzgucpfa8SYg19NFxkqI/edit)
 
 # Group Members:
 * Kurumi Asano
