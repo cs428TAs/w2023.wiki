@@ -13,7 +13,9 @@ Nebula is a visionary project that aims to solve the persistent problem of selli
 * Philip Richey
 
  Chief Architect: Josh Mann
+
  UX Architect: Philip Richey
+
  Project Manager: Rembrand P. Pardo
 
 # Deliverables:
