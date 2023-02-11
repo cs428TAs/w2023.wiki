@@ -52,6 +52,7 @@ https://docs.google.com/spreadsheets/d/1Dl3qmYLRZEzB2iR9_oS4WT9u0wBZtyMojsOJ-gTp
 
 # Status Reports
 #1: [Status Report #1 - Status Report.pdf](https://github.com/cs428TAs/w2023/files/10714669/Status.Report.1.-.Status.Report.pdf)
+
 #2: https://docs.google.com/spreadsheets/d/1urWtR8EJ6k1iqPkZkYJabqymJfTrHLEY5E0WjQ3UYEA/edit?usp=sharing
 
 
