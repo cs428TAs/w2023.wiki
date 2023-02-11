@@ -20,6 +20,7 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 # Status Reports:
 
 [Status Report #1 feb-4-2023](https://github.com/cs428TAs/w2023/files/10669313/status-report-feb-4.xlsx)
+
 [Status Report #2 feb-11-2023](https://docs.google.com/spreadsheets/d/1wHHnecRMHA_rMn5fZDrSyUFL7_Pvl-aEhG4LZ0-SzM0/edit#gid=0)
 
 # Deliverables:
