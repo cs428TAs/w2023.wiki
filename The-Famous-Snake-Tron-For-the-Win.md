@@ -9,17 +9,26 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 - Jacob Noorda: Front-End Programmer
 - Tanner Pearson: Front-End Programmer
 
-## Minimum Requirements for The Famous Snake Tron FTW:
-> - Browser client
-> - Node js server on the cloud (Azure maybe)
+## Minimum Requirements for The Famous Snake Tron FTW (1st demo):
+> - Client runs in browser
+> - Node js server on the cloud - Azure
 > - Cloud-based two-player connectivity.
-> - Basic database
-> - 2 players
 > - Stationary blank map
 > - 1 fruit at a time, randomly generated
+> - Snakes do not yet grow
 > - Basic graphics (circle for fruit, block for snake, etc.)
 
-### Cool Stuff To Add/Stretch Goals
+##  Requirements for The Famous Snake Tron FTW (2nd demo):
+> - Support for multiple players at once
+> - Snakes grow as they eat apples
+> - Players "die" when they hit the border or another snake.
+
+##  Requirements for The Famous Snake Tron FTW (3nd demo):
+> - Multiple apples and/or "powerups" available
+> - Team-based or free-for-all modes
+> - Enhanced graphics
+
+### Cool Stuff To Add/Stretch Goals:
 - 3-4 players
 - Movable map, barriers
 - Multiple fruits and/or power-ups
@@ -28,7 +37,6 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 - AI opponent (If we really need extra stuff)
 - Additional 2-player game modes (solving puzzles. Call it fire snake and water.. snake)
 - Enhanced Graphics for snakes, fruit, and barriers
-- Android app for client
 
 ## ORG CHART
 <img src="https://user-images.githubusercontent.com/60210286/216792758-900873e1-fbe7-472a-8df0-27a4a5cf98e7.png"
