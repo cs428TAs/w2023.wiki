@@ -13,7 +13,7 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 ![image](https://user-images.githubusercontent.com/77473043/212197406-0bc0688d-2268-442e-b0f2-0cf36e222ef4.png)
 
 # Org Chart
-<img width="533" alt="image" src="https://user-images.githubusercontent.com/77473043/218567167-dd5f98d2-f3f6-4b09-b631-b4f5d39c3217.png">
+![image](https://user-images.githubusercontent.com/77473043/218567167-dd5f98d2-f3f6-4b09-b631-b4f5d39c3217.png)
 
 
 # Team Roles and Responsibilities
