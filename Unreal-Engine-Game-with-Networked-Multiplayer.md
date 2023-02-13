@@ -41,6 +41,11 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 ### Deliverable #3 - Project Requirements
 [Project Requirements](https://docs.google.com/document/d/1C7Tqyi9Jn4y6689kClyjezFgp2Vobj7ukUp3l-4jbhM/edit#heading=h.vun3vmkiotbx)
 
+
+### Deliverable #4 - PERT and Gantt charts
+PERT image here
+Gant image here
+
 # Status Reports
 Status Report 01
 
