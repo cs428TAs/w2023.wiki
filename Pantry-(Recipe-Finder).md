@@ -9,6 +9,7 @@ https://github.com/Paytonjhall/Pantry-
 ## Status Reports
 * [Status Report (February 4, 2023)](https://docs.google.com/spreadsheets/d/1pAaU1IApUIPc40F_JhP38UWqqtQodz3JCCvuPbH1U_Y/edit#gid=1782112921)
 * [Status Report (February 11, 2023)](https://docs.google.com/spreadsheets/d/1pEZErxdfX_uGLI39G-F0oAMg8llVQdIxFNjIMh9v9ik/edit#gid=1782112921)
+* [Status Report (February 18, 2023)](https://docs.google.com/spreadsheets/d/1A62l5BBAzvN2YjoVP_mVbUqrMFNZvQuQKF7e1Vlokz0/edit#gid=1782112921)
 
 ## Org Chart
 
