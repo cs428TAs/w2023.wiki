@@ -13,10 +13,14 @@ https://github.com/Paytonjhall/Pantry-
 
 ## Org Chart
 
-![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/01e0d372bfa44ff9fc4782958d696e2772bce72e/Org%20Chart.jpeg)
+![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/15efc8a2e1c1e32e0177602e44fe9d9d65aeadf9/images/wiki_images/Org%20Chart.jpeg)
 
 ## Project Requirements
 [Project Requirements](https://docs.google.com/document/d/1GLdKpnPQyUrAsMBv9LZtvNxV1zwvi-XmbR2E3ZyGPZk/edit)
+
+## PERT Chart
+
+![PERT Chart](https://github.com/Paytonjhall/Pantry-/blob/15efc8a2e1c1e32e0177602e44fe9d9d65aeadf9/images/wiki_images/PERT%20chart.jpeg)
 
 ## Tech Stack
 
