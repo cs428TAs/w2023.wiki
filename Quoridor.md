@@ -8,7 +8,7 @@
 
 [#3: Requirements Document](#3-Requirements-Document)
 
-[#4: PERT/Gantt Chart](#4-Pert/Gantt-Chart)
+[#4: PERT/Gantt Chart](#4-PertGantt-Chart)
 
 ## [Status Reports](#Status-Reports-1)
 
