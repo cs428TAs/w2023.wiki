@@ -8,6 +8,8 @@
 
 [#3: Requirements Document](#3-Requirements-Document)
 
+[#4: PERT/Gantt Chart](#4-Pert/Gantt-Chart)
+
 ## [Status Reports](#Status-Reports-1)
 
 [#1: 2/4/2023](#242023)
@@ -78,6 +80,12 @@
 
 * Scoreboard
   * Keeps track of player who has won the most matches
+
+## #4 Pert/Gantt Chart
+[PERT Chart.pdf](https://github.com/cs428TAs/w2023/files/10743278/PERT.Chart.pdf)
+[Gantt Chart.pdf](https://github.com/cs428TAs/w2023/files/10743281/Gantt.Chart.-.Sheet1.pdf)
+![image](https://user-images.githubusercontent.com/77412657/219037122-c3f87d37-e9e9-4742-ae44-dfa988d73b3d.png)
+![image](https://user-images.githubusercontent.com/77412657/219037193-f0a8fc0f-726f-408c-9b33-1067b6f5994a.png)
 
 
 # Status Reports
