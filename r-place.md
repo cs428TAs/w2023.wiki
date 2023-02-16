@@ -55,7 +55,7 @@ Drew Bonnett
 # Timeline Charts
 
 [PERT Chart]
-https://github.com/HangNailInc/hangnail/blob/main/for_school/R_PLACE%20PERT.png
+(https://github.com/HangNailInc/hangnail/blob/main/for_school/R_PLACE%20PERT.png)
 
 [Gantt Chart]
 
