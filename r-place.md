@@ -52,6 +52,13 @@ Drew Bonnett
 
 [Requirements Document](https://docs.google.com/document/d/1p8xLFlvBZaqwTZo3paR1ctXE5dZktc33EpUVbEhdM1k/edit?usp=sharing)
 
+# Timeline Charts
+
+[PERT Chart]
+https://github.com/HangNailInc/hangnail/blob/main/for_school/R_PLACE%20PERT.png
+
+[Gantt Chart]
+
 # Status Reports
 
 All status reports [found here](https://docs.google.com/spreadsheets/d/1xm6vrNCZvvOH6orKyEjeW9V3tTVTbo6A7lEnitXIPeQ/edit?usp=sharing).
