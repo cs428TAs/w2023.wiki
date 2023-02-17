@@ -44,7 +44,9 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 
 ### Deliverable #4 - PERT and Gantt charts
 PERT image here
-[428 Gantt Chart - Unreal Engine.pdf](https://github.com/cs428TAs/w2023/files/10771806/428.Gantt.Chart.-.Unreal.Engine.pdf)
+
+[Gantt Chart](https://github.com/cs428TAs/w2023/files/10771806/428.Gantt.Chart.-.Unreal.Engine.pdf)
+
 
 
 # Status Reports
