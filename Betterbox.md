@@ -19,6 +19,10 @@ This project is a mobile application that allows users to rate and give opinions
 ## PERT Chart
 [PERT_chart.pdf](https://github.com/cs428TAs/w2023/files/10770890/PERT_chart.pdf)
 ![Screen Shot 2023-02-17 at 12 44 17 PM](https://user-images.githubusercontent.com/77423546/219774466-4efa2dc0-3269-4f13-a8e3-dae4ebaa9070.png)
+## Gantt Chart
+[Gantt_chart.pdf](https://github.com/cs428TAs/w2023/files/10771180/Gantt_chart.
+![Screen Shot 2023-02-17 at 12 58 22 PM](https://user-images.githubusercontent.com/77423546/219779750-0fe883f9-0fc5-42e3-9d17-fd13c3eb4874.png)
+pdf)
 
 ## Requirements
 [Requirements](https://docs.google.com/document/d/1YS_3KjgzpBFPR9GNQzudHwjKXJUJ32eBHUse7gnxGJ8/edit?usp=sharing)
