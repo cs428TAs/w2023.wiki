@@ -33,3 +33,6 @@ Proposed by: Dallin Bowie
 
 # PERT Chart
 [PERT](https://github.com/rbstrauss98/aardvark/blob/main/PERT%20Chart.png)
+
+# Gantt Chart
+[Gantt Chart in Google Sheets](https://docs.google.com/spreadsheets/d/1TeNB_ne3lPgpLOUglW823o-0Ad1kB6NOLjJQHQJR85Q/edit?usp=sharing)
