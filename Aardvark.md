@@ -25,7 +25,11 @@ Proposed by: Dallin Bowie
 
 # Status Reports
 [StatusReport01](https://github.com/rbstrauss98/aardvark/blob/main/Aardvark%20report%20(1).xlsx)
+
 [StatusReport02](https://github.com/rbstrauss98/aardvark/blob/main/Aardvark%20report%202%20-%20Sheet1.csv)
 
 # Requirements
 [Link to Google doc](https://docs.google.com/document/d/1qh_Z-gb9oVGyNqa2Y-JWFi96G-mTPZzXZMl5F_xanNY/edit?usp=sharing)
+
+# PERT Chart
+[PERT](https://github.com/rbstrauss98/aardvark/blob/main/PERT%20Chart.png)
