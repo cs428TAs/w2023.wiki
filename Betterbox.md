@@ -16,8 +16,11 @@ This project is a mobile application that allows users to rate and give opinions
 ## Organization
 [Organization Chart.pdf](https://github.com/cs428TAs/w2023/files/10593608/Organization.Chart.pdf)
 ![Screen Shot 2023-02-03 at 6 15 23 PM](https://user-images.githubusercontent.com/77423546/216737514-59812bfb-f3c1-481f-9fda-fe5ec4bb56b1.png)
+## PERT Chart
+[PERT_chart.pdf](https://github.com/cs428TAs/w2023/files/10770890/PERT_chart.pdf)
 ## Requirements
 [Requirements](https://docs.google.com/document/d/1YS_3KjgzpBFPR9GNQzudHwjKXJUJ32eBHUse7gnxGJ8/edit?usp=sharing)
+
 ### Roles Descriptions
 
 ##### Project Manager
