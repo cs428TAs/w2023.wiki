@@ -28,6 +28,8 @@ Proposed by: Dallin Bowie
 
 [StatusReport02](https://github.com/rbstrauss98/aardvark/blob/main/Aardvark%20report%202%20-%20Sheet1.csv)
 
+[StatusReport03](https://docs.google.com/spreadsheets/d/1tuwoXgbdm6HNAj9fDZpJt2nCcW29VAfCKK77BEizmRY/edit?usp=sharing)
+
 # Requirements
 [Link to Google doc](https://docs.google.com/document/d/1qh_Z-gb9oVGyNqa2Y-JWFi96G-mTPZzXZMl5F_xanNY/edit?usp=sharing)
 
