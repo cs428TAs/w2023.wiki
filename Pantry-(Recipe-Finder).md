@@ -20,7 +20,11 @@ https://github.com/Paytonjhall/Pantry-
 
 ## PERT Chart
 
-![PERT Chart](https://github.com/Paytonjhall/Pantry-/blob/15efc8a2e1c1e32e0177602e44fe9d9d65aeadf9/images/wiki_images/PERT%20chart.jpeg)
+![PERT Chart](https://github.com/Paytonjhall/Pantry-/blob/e85ddfaedfa29a35bfcb3770053c3069d83edc41/images/wiki_images/PERT%20chart.jpeg)
+
+## Gantt Chart
+![Gantt Chart](https://github.com/Paytonjhall/Pantry-/blob/e85ddfaedfa29a35bfcb3770053c3069d83edc41/images/wiki_images/Gantt%20chart.jpeg)
+
 
 ## Tech Stack
 
