@@ -23,8 +23,14 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 
 [Status Report #2 feb-11-2023](https://docs.google.com/spreadsheets/d/1wHHnecRMHA_rMn5fZDrSyUFL7_Pvl-aEhG4LZ0-SzM0/edit#gid=0)
 
+[Status Report #3 feb-18-2023](https://docs.google.com/spreadsheets/d/18GBBA6DdcCQ0mcXayyhKwxbkN2aJLMu2JRBLWwHEkW8/edit#gid=82767908)
+
 # Deliverables:
 [Deliverable 3: Project Requirements](https://docs.google.com/document/d/1rmLuLocsQ9oJi525nsQ60r_Kzgucpfa8SYg19NFxkqI/edit)
+
+[Deliverable 4: Pert Chart](https://github.com/cs428TAs/w2023/files/10775190/PERT_Chart_-_Subscription_Manager.1.pdf)
+
+[Deliverable 4: Gantt Chart](https://docs.google.com/spreadsheets/d/1PkjQpuUDhuAiQBIh7_uCJMXO9hlhIhzOsN-pyGYC0eU/edit#gid=1655834755)
 
 # Group Members:
 * Kurumi Asano
