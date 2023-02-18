@@ -45,7 +45,7 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 ### Deliverable #4 - PERT and Gantt charts
 #### PERT Chart
 
-<img src="https://user-images.githubusercontent.com/64574457/219820681-ea68a62a-680e-4ef2-ae31-1a38947271a4.png" width="85%" />
+<img src="https://user-images.githubusercontent.com/64574457/219820681-ea68a62a-680e-4ef2-ae31-1a38947271a4.png" width="100%" />
 
 
 #### Gantt Chart
