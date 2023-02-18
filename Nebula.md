@@ -16,6 +16,8 @@ Nebula is a visionary project that aims to solve the persistent problem of selli
 # Deliverables:
 * <a href="https://github.com/cs428TAs/w2023/files/10750940/Org.chart.and.responsabilities.pdf" target="_blank">Org chart and responsabilities.pdf</a>
 * <a href="https://github.com/cs428TAs/w2023/files/10750874/Product.Requirements.pdf" target="_blank">Product Requirements.pdf</a>
+![PERT chart](https://user-images.githubusercontent.com/70545887/219901964-247575a0-4618-4c7b-8d0a-eca3f7721912.png)
+
 
 
 # Status Reports 
