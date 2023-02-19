@@ -17,7 +17,7 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 # Org Chart
 ![image](https://user-images.githubusercontent.com/77473043/218567167-dd5f98d2-f3f6-4b09-b631-b4f5d39c3217.png)
 
-* PERT & GANTT Charts
+# PERT & GANTT Charts
 ![image](https://user-images.githubusercontent.com/77473043/219908608-df1d87d6-4ae3-46c1-ae1d-47a4ba7b33b1.png)
 
 
