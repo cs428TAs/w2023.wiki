@@ -57,7 +57,7 @@ Drew Bonnett
 ![PERT Chart](https://github.com/HangNailInc/hangnail/blob/main/for_school/R_PLACE%20PERT.png)
 
 [Gantt Chart](https://github.com/HangNailInc/hangnail/blob/main/for_school/Gant%20Chart%20-%20Sheet1.pdf)
-![Gantt Chart](https://github.com/HangNailInc/hangnail/blob/main/for_school/Gant%20Chart%20-%20Sheet1.pdf)
+![Gantt Chart](https://github.com/HangNailInc/hangnail/commit/d7240ad5b12f49808f3a9445dc55333af4cb2d26)
 
 # Status Reports
 
