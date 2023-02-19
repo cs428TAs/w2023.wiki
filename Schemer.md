@@ -5,6 +5,8 @@ Jacob Christensen, Emma Harrington, Drew Moss, Adam Ryan, Eric Spencer, Marcus T
 ## Status Reports
 - [Schemer Status Report 2.4.23.xlsx](https://github.com/cs428TAs/w2023/files/10610124/Schemer.Status.Report.2.4.23.xlsx)
 - [Schemer Status Report 2.11.23.xlsx](https://github.com/cs428TAs/w2023/files/10715271/Schemer.Status.Report.2.11.23.xlsx)
+- [Schemer Status Report 2.18.23.xlsx](https://github.com/cs428TAs/w2023/files/10775558/Schemer.Status.Report.2.18.23.xlsx)
+
 
 ## Project Description
 
