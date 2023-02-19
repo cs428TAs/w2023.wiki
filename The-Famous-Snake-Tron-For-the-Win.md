@@ -49,9 +49,22 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 
 <img src="https://user-images.githubusercontent.com/60210286/216793160-9d4f58d0-1cc0-43fd-be0c-6ffcdf93895d.png">
 
+![](https://media.discordapp.net/attachments/1071145980134694932/1074923980743516170/image.png)
+
+## PERT Chart
+
+https://media.discordapp.net/attachments/1071145980134694932/1074923980743516170/image.png
+
+## GANT Chart
+
+https://media.discordapp.net/attachments/1071145980134694932/1074855616360747028/image.png?width=1410&height=802
+
 ## Status Reports
 #### Status Report Week 1
 ![image](https://user-images.githubusercontent.com/60210286/216808678-a913609d-93c9-4a6a-bcf3-04d6bb940b14.png)
 
 #### Status Report Week 2
 ![image](https://user-images.githubusercontent.com/60210286/218296290-1a624115-8a0c-47db-91bb-a93c14b3299d.png)
+
+#### Status Report Week 3
+![image](https://user-images.githubusercontent.com/60210286/219931946-7aee6503-2aa7-4653-a90b-8fd1026a5ba3.png)
