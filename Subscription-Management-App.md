@@ -7,8 +7,8 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 * Way to remove subscriptions, and modify them.
 * Nice graphs to display the stats of total spent.
 
-# Implementation ideas
-* An app in some software (Probably android compatible to test it).
+# Implementation
+* An app in Java for android.
 * A backend to handle signing in, adding, removing, updating, subscriptions. 
 * A way to calculate and update costs as the subscriptions are renewed and re-billed.
 * Push notifications from the back-end to the app when they need to be notified.
