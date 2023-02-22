@@ -10,6 +10,8 @@
 
 [#4: PERT/Gantt Chart](#4-PertGantt-Chart)
 
+[#5: Arch & Design](#5-ArchDesign-Document)
+
 ## [Status Reports](#Status-Reports-1)
 
 [#1: 2/4/2023](#242023)
@@ -88,6 +90,14 @@
 [Gantt Chart.pdf](https://github.com/cs428TAs/w2023/files/10743281/Gantt.Chart.-.Sheet1.pdf)
 ![image](https://user-images.githubusercontent.com/77412657/219037122-c3f87d37-e9e9-4742-ae44-dfa988d73b3d.png)
 ![image](https://user-images.githubusercontent.com/77412657/219037193-f0a8fc0f-726f-408c-9b33-1067b6f5994a.png)
+
+
+## #5 Arch/Design Document
+[Architecture & Design Document](https://github.com/cs428TAs/w2023/files/10806216/Architecture.Design.docx)
+
+![image](https://user-images.githubusercontent.com/77412657/220694167-79a88dea-8488-43b5-9d10-eb910987c24e.png)
+![image](https://user-images.githubusercontent.com/77412657/220694218-4fb62d6c-09ab-4282-957a-a581842c8126.png)
+
 
 
 # Status Reports
