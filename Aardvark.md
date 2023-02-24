@@ -23,21 +23,21 @@ Proposed by: Dallin Bowie
 * Dallan Adamson
 * Colby Lyman
 
-# Status Reports
+## Status Reports
 [StatusReport01](https://github.com/rbstrauss98/aardvark/blob/main/Aardvark%20report%20(1).xlsx)
 
 [StatusReport02](https://github.com/rbstrauss98/aardvark/blob/main/Aardvark%20report%202%20-%20Sheet1.csv)
 
 [StatusReport03](https://docs.google.com/spreadsheets/d/1tuwoXgbdm6HNAj9fDZpJt2nCcW29VAfCKK77BEizmRY/edit?usp=sharing)
 
-# Requirements
+## Requirements
 [Link to Google doc](https://docs.google.com/document/d/1qh_Z-gb9oVGyNqa2Y-JWFi96G-mTPZzXZMl5F_xanNY/edit?usp=sharing)
 
-# PERT Chart
+## PERT Chart
 [PERT](https://github.com/rbstrauss98/aardvark/blob/main/PERT%20Chart.png)
 
-# Gantt Chart
+## Gantt Chart
 [Gantt Chart in Google Sheets](https://docs.google.com/spreadsheets/d/1TeNB_ne3lPgpLOUglW823o-0Ad1kB6NOLjJQHQJR85Q/edit?usp=sharing)
 
-# Architecture and Design Document
+## Architecture and Design Document
 [Arch and Design Doc](https://docs.google.com/document/d/1awaBj_mNkA5wYFt5KFwKp_HCvkIyx1_NuNK0nFNPRw0/edit?usp=sharing)
