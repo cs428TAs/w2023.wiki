@@ -60,8 +60,8 @@ Our [Gantt chart](https://trello.com/invite/b/VH1jfSKW/ATTI42f8116e88077e6922767
 ![image](https://user-images.githubusercontent.com/20428710/219885459-f00e6c33-4135-4fbd-aab6-c011727e6b87.png)
 
 # Architecture
-Write up: [here](https://docs.google.com/document/d/10LQTsACcz03CtSQtbRi8XhLZDaQieNhjuCwoBgpLeCE/edit)
-Diagram: [here](https://tinyurl.com/CS428-Architecture) 
+* Write up: [here](https://docs.google.com/document/d/10LQTsACcz03CtSQtbRi8XhLZDaQieNhjuCwoBgpLeCE/edit)
+* Diagram: [here](https://tinyurl.com/CS428-Architecture) 
 
 # Status Reports
 * [StatusReport01](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EXLksidKGtFHmQcKaP_bCD0BTVJkNfTstM3L4clns6ZSIA?e=rkZMSy)
