@@ -52,6 +52,10 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 
 <img src="https://user-images.githubusercontent.com/64574457/219820673-e58b2c55-0895-4f8b-8577-8cc3f87051d5.png" width="85%" />
 
+#### Architecture Doc
+
+https://docs.google.com/document/d/1hztaQowX39fGAktqXmO2YJATPgKcNbp21mxQ_GALcb4/
+
 
 # Status Reports
 Status Report 01
