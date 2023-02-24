@@ -38,3 +38,6 @@ Proposed by: Dallin Bowie
 
 # Gantt Chart
 [Gantt Chart in Google Sheets](https://docs.google.com/spreadsheets/d/1TeNB_ne3lPgpLOUglW823o-0Ad1kB6NOLjJQHQJR85Q/edit?usp=sharing)
+
+## Architecture and Design Document
+[Arch and Design Doc](https://docs.google.com/document/d/1awaBj_mNkA5wYFt5KFwKp_HCvkIyx1_NuNK0nFNPRw0/edit?usp=sharing)
