@@ -32,6 +32,8 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 
 [Deliverable 4: Gantt Chart](https://docs.google.com/spreadsheets/d/1PkjQpuUDhuAiQBIh7_uCJMXO9hlhIhzOsN-pyGYC0eU/edit#gid=1655834755)
 
+[Deliverable 5: Architecture & Design](https://docs.google.com/document/d/1yZmFIIednVF_sXYKNhAR-zPV7GZakc5nlayQExRxHrQ/edit?usp=sharing)
+
 # Group Members:
 * Kurumi Asano
 * Seungyoul Baek
