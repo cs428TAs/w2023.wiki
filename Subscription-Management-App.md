@@ -25,6 +25,8 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 
 [Status Report #3 feb-18-2023](https://docs.google.com/spreadsheets/d/18GBBA6DdcCQ0mcXayyhKwxbkN2aJLMu2JRBLWwHEkW8/edit#gid=82767908)
 
+[Status Report #4 feb-25-2023](https://docs.google.com/spreadsheets/d/1yarx0wseMDNq7r5PvfuoINcFqubY_y43J7_Zn87O5vg/edit?usp=sharing)
+
 # Deliverables:
 [Deliverable 3: Project Requirements](https://docs.google.com/document/d/1rmLuLocsQ9oJi525nsQ60r_Kzgucpfa8SYg19NFxkqI/edit)
 
