@@ -67,4 +67,5 @@ Our [Gantt chart](https://trello.com/invite/b/VH1jfSKW/ATTI42f8116e88077e6922767
 * [StatusReport01](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EXLksidKGtFHmQcKaP_bCD0BTVJkNfTstM3L4clns6ZSIA?e=rkZMSy)
 * [StatusReport02](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EfJOPrc6zJVPrf-PqgK8rFwBTR-Tk5K0PhfXzkglu6fnOg?e=1aCwct)
 * [StatusReport03](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EQUlCPkaY3VMp0oUa-ycKuIBR_secCzHrHmRGWRpSlhyyw?e=YjBvjy)
+* [StatusReport04](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/Ed3dm79dSxJCjnif7rOdohkBSYxnlg44fFllCzR9B2P4oA?e=xX8c28)
 
