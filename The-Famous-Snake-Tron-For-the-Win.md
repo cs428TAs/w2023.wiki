@@ -55,12 +55,14 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 - TODO: Update to new image
 <img src="https://user-images.githubusercontent.com/60210286/216793160-9d4f58d0-1cc0-43fd-be0c-6ffcdf93895d.png">
 
-![](https://media.discordapp.net/attachments/1071145980134694932/1074923980743516170/image.png)
-
 #### Choices and Trade-offs
 - We chose to use Javascript for streamlined Server/Client communication. As JS is object-based and not object-oriented, this comes at the cost of object-oriented tools available in other languages like true inheritance
 
-#### 
+#### Putting it Together
+- This Architecture will keep core front and backend processes separate and distinct, allowing us to create our first modular demo and build the game from there.
+- Javascript libraries will allow us to easily handle communication and focus on improved gameplay and graphics.
+
+![](https://media.discordapp.net/attachments/1071145980134694932/1074923980743516170/image.png)
 
 ## PERT Chart
 
