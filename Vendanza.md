@@ -60,6 +60,9 @@ https://docs.google.com/spreadsheets/d/1Dl3qmYLRZEzB2iR9_oS4WT9u0wBZtyMojsOJ-gTp
 
 #2: [Status Report #2 - Status Report.pdf](https://github.com/cs428TAs/w2023/files/10775666/Status.Report.2.-.Status.Report.pdf)
 
-#3: https://docs.google.com/spreadsheets/d/1urWtR8EJ6k1iqPkZkYJabqymJfTrHLEY5E0WjQ3UYEA/edit?usp=sharing
+#3: [Status Report #3 - Status Report.pdf](https://github.com/cs428TAs/w2023/files/10832880/Status.Report.3.-.Status.Report.pdf)
+
+#4: https://docs.google.com/spreadsheets/d/1urWtR8EJ6k1iqPkZkYJabqymJfTrHLEY5E0WjQ3UYEA/edit?usp=sharing
+
 
 
