@@ -24,6 +24,8 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 # Architecture Sheet
 ![image](https://user-images.githubusercontent.com/70670628/221391955-7dc12768-b216-406e-8b40-f82b87f94d67.png)
 The above image outlines the general control flow of the products intended functionality. On the left is the portion describing the basic necessary functions of the front end, and the right side describes the overall structure of the back end. Front end/Back end communication is represented by the pointed shapes.
+![image](https://user-images.githubusercontent.com/70670628/221392140-4018b687-1dda-4760-a3ba-8cab708c1d00.png)
+The above image outlines the schema of our model objects in UML format. While this is primarily used to describe how things are stored in the back end, it also disambiguates the overall structure and format on both front and back end, serving as a glossary of sorts. Though this exact format won't necessarily be used in every part of the implementation, it informs us what format data is available in.
 
 # Team Roles and Responsibilities
 ## Emma H
