@@ -80,3 +80,7 @@ https://media.discordapp.net/attachments/1071145980134694932/1074855616360747028
 
 #### Status Report Week 3
 ![image](https://user-images.githubusercontent.com/60210286/219931946-7aee6503-2aa7-4653-a90b-8fd1026a5ba3.png)
+
+### Status Report Week 4
+![image](https://user-images.githubusercontent.com/60210286/221386528-f8537fa0-7d37-40db-8058-55b02f675cdd.png)
+
