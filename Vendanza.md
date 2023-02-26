@@ -55,6 +55,14 @@ https://docs.google.com/spreadsheets/d/1Dl3qmYLRZEzB2iR9_oS4WT9u0wBZtyMojsOJ-gTp
 # Gantt Chart
 ![cs_428_2023-02-18_09 09pm](https://user-images.githubusercontent.com/47708000/219922275-e7f49cb3-3d6e-4077-a6e8-e44e808c13fe.png)
 
+# Architecture & Design Docs
+High Level architecture: ![Vendanza Architecture Docs - High Level Overview](https://user-images.githubusercontent.com/47708000/221391353-d933c2e7-49b1-4e6d-82a8-7d6050f5bc66.png)
+
+Database ER Diagrams: ![Vendanza Architecture Docs - Database ER Diagram](https://user-images.githubusercontent.com/47708000/221391370-3d9bbc6f-3291-4bf8-9326-fb6518fcd461.png)
+
+
+Frontend user flows: ![Vendanza Architecture Docs - User Flows](https://user-images.githubusercontent.com/47708000/221391348-b08b2fc0-33df-43d1-a3c5-2bd26fc8cfe1.png)
+
 # Status Reports
 #1: [Status Report #1 - Status Report.pdf](https://github.com/cs428TAs/w2023/files/10714669/Status.Report.1.-.Status.Report.pdf)
 
