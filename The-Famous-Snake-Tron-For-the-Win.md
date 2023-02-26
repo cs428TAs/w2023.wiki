@@ -52,8 +52,7 @@ It's a pretty simple idea: we code snake, but make it a two-player version that 
 - To deliver a mildly entertaining multiplayer game which takes inspiration from the classic games Snake and Tron
 
 #### High-Level Architecture Diagram:
-- TODO: Update to new image
-<img src="https://user-images.githubusercontent.com/60210286/216793160-9d4f58d0-1cc0-43fd-be0c-6ffcdf93895d.png">
+![image](https://user-images.githubusercontent.com/60210286/221386397-40457fab-0d0f-43c7-9b6d-f6da76fb8df7.png)
 
 #### Choices and Trade-offs
 - We chose to use Javascript for streamlined Server/Client communication. As JS is object-based and not object-oriented, this comes at the cost of object-oriented tools available in other languages like true inheritance
