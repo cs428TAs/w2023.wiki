@@ -12,6 +12,9 @@ https://github.com/Paytonjhall/Pantry-
 * [Status Report (February 18, 2023)](https://docs.google.com/spreadsheets/d/1A62l5BBAzvN2YjoVP_mVbUqrMFNZvQuQKF7e1Vlokz0/edit#gid=1782112921)
 * [Status Report (February 25, 2023)](https://docs.google.com/spreadsheets/d/1J_RULs94AUHwcLjUUp3qhBHHInVfcbwFtKmXQZJ0qf0/edit#gid=1782112921)
 
+## Architecture and Design Document
+[Architecture and Design Document](https://docs.google.com/document/d/1u4MNMali-unNlArxx4YJe1gItoJQm34mUpVA-S-RPbo/edit)
+
 ## Org Chart
 
 ![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/15efc8a2e1c1e32e0177602e44fe9d9d65aeadf9/images/wiki_images/Org%20Chart.jpeg)
