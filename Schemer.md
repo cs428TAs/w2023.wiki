@@ -22,6 +22,7 @@ Build a website that helps authors of Fiction novels organize their plots, chara
 ![image](https://user-images.githubusercontent.com/77473043/219908646-a86c504d-69ac-4858-b937-c22182750928.png)
 
 # Architecture Sheet
+![image](https://user-images.githubusercontent.com/70670628/221391955-7dc12768-b216-406e-8b40-f82b87f94d67.png)
 
 
 # Team Roles and Responsibilities
