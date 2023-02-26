@@ -59,6 +59,9 @@ Drew Bonnett
 [Gantt Chart](https://github.com/HangNailInc/hangnail/commit/d7240ad5b12f49808f3a9445dc55333af4cb2d26)
 ![Gantt Chart](https://github.com/HangNailInc/hangnail/commit/d7240ad5b12f49808f3a9445dc55333af4cb2d26)
 
+# Architecture and Design Document
+[Architecture and Design Document](https://docs.google.com/document/d/1mjKrPqNT4vYvJDGtDWVmCSlKf6TdU1vvpncAzjzqJZs/edit?usp=sharing)
+
 # Status Reports
 
 All status reports [found here](https://docs.google.com/spreadsheets/d/1xm6vrNCZvvOH6orKyEjeW9V3tTVTbo6A7lEnitXIPeQ/edit?usp=sharing).
