@@ -12,6 +12,8 @@
 
 [#5: Arch & Design](#5-ArchDesign-Document)
 
+[#6: Test/SQA](#6-TestSQA-Document)
+
 ## [Status Reports](#Status-Reports-1)
 
 [#1: 2/4/2023](#242023)
@@ -99,6 +101,10 @@
 
 ![image](https://user-images.githubusercontent.com/77412657/220694167-79a88dea-8488-43b5-9d10-eb910987c24e.png)
 ![image](https://user-images.githubusercontent.com/77412657/220694218-4fb62d6c-09ab-4282-957a-a581842c8126.png)
+
+## #6 Test/SQA Document
+[Quoridor Test Plan](https://github.com/cs428TAs/w2023/files/10845136/Quoridor.Test.Plan.docx)
+![image](https://user-images.githubusercontent.com/77412657/221711239-134a8933-aedc-4bce-af46-26e5140c4f12.png)
 
 
 
