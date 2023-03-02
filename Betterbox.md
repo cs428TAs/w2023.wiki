@@ -25,6 +25,9 @@ This project is a mobile application that allows users to rate and give opinions
 ## Gantt Chart
 [Gantt_chart.pdf](https://github.com/cs428TAs/w2023/files/10771180/Gantt_chart.pdf)
 ![Screen Shot 2023-02-17 at 12 58 22 PM](https://user-images.githubusercontent.com/77423546/219779750-0fe883f9-0fc5-42e3-9d17-fd13c3eb4874.png)
+## Test/SQA Plan
+[Test_Plan.pdf](https://github.com/cs428TAs/w2023/files/10876621/Test_Plan.pdf)
+
 
 
 ## Requirements
