@@ -13,21 +13,24 @@ https://github.com/Paytonjhall/Pantry-
 * [Status Report (February 25, 2023)](https://docs.google.com/spreadsheets/d/1J_RULs94AUHwcLjUUp3qhBHHInVfcbwFtKmXQZJ0qf0/edit#gid=1782112921)
 * [Status Report (March 4, 2023)](https://docs.google.com/spreadsheets/d/1d4WrtlP7ih5uxMTtNItSQG9aLWP30a0rdKVh_Eo3zFw/edit#gid=1782112921)
 
-## Architecture and Design Document
+##Deliverables
+### Architecture and Design Document
 [Architecture and Design Document](https://docs.google.com/document/d/1u4MNMali-unNlArxx4YJe1gItoJQm34mUpVA-S-RPbo/edit)
+### Testing and Quality Assurance Plan
+[Testing and Quality Assurance Plan](https://docs.google.com/document/d/15TMqN_9o5sZewWD_2tyNQt-sGEFbq8WoY9RZ0crADxM/edit?usp=sharing)
 
-## Org Chart
+### Org Chart
 
 ![Org Chart](https://github.com/Paytonjhall/Pantry-/blob/15efc8a2e1c1e32e0177602e44fe9d9d65aeadf9/images/wiki_images/Org%20Chart.jpeg)
 
-## Project Requirements
+### Project Requirements
 [Project Requirements](https://docs.google.com/document/d/1GLdKpnPQyUrAsMBv9LZtvNxV1zwvi-XmbR2E3ZyGPZk/edit)
 
-## PERT Chart
+### PERT Chart
 
 ![PERT Chart](https://github.com/Paytonjhall/Pantry-/blob/e85ddfaedfa29a35bfcb3770053c3069d83edc41/images/wiki_images/PERT%20chart.jpeg)
 
-## Gantt Chart
+### Gantt Chart
 ![Gantt Chart](https://github.com/Paytonjhall/Pantry-/blob/e85ddfaedfa29a35bfcb3770053c3069d83edc41/images/wiki_images/Gantt%20chart.jpeg)
 
 
