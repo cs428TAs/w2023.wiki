@@ -28,6 +28,9 @@ The above image outlines the general control flow of the products intended funct
 ![image](https://user-images.githubusercontent.com/70670628/221392140-4018b687-1dda-4760-a3ba-8cab708c1d00.png)
 The above image outlines the schema of our model objects in UML format. While this is primarily used to describe how things are stored in the back end, it also disambiguates the overall structure and format on both front and back end, serving as a glossary of sorts. Though this exact format won't necessarily be used in every part of the implementation, it informs us what format data is available in.
 
+# Testing & Q/A Plan
+https://docs.google.com/document/d/11yjB0h8u28Fo1phL7POPVrE4A64O2WXGwI_DzLdrFPA/edit?usp=sharing
+
 # Team Roles and Responsibilities
 ## Emma H
 Front-end Engineer
