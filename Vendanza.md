@@ -63,9 +63,11 @@ Database ER Diagrams: ![Vendanza Architecture Docs - Database ER Diagram](https:
 
 Frontend user flows: ![Vendanza Architecture Docs - User Flows](https://user-images.githubusercontent.com/47708000/221391348-b08b2fc0-33df-43d1-a3c5-2bd26fc8cfe1.png)
 
-![image](https://user-images.githubusercontent.com/59929091/222929280-1f23ddb4-419b-44fc-a4d4-e07b066756e0.png)
 
 Frontend Design docs: https://www.figma.com/file/apb6OihDfcm0FM1dUxLL3z/Vendanza?node-id=0%3A1&t=ay4O7y1tPvdLgNIJ-0
+
+# QA Test Plan
+![image](https://user-images.githubusercontent.com/59929091/222929280-1f23ddb4-419b-44fc-a4d4-e07b066756e0.png)
 
 # Status Reports
 #1: [Status Report #1 - Status Report.pdf](https://github.com/cs428TAs/w2023/files/10714669/Status.Report.1.-.Status.Report.pdf)
