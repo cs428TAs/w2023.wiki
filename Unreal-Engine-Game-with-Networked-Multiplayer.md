@@ -56,6 +56,10 @@ A simple fighting game where you have 2 minutes to customize your fighter. You c
 
 https://docs.google.com/document/d/1hztaQowX39fGAktqXmO2YJATPgKcNbp21mxQ_GALcb4/
 
+#### Test Plan
+
+https://docs.google.com/document/d/1kP3xf2qJnV_Y7lmfBkXLPdFpXUB2DmWaVu00V6CVsVg/edit
+
 
 # Status Reports
 Status Report 01
