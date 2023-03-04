@@ -38,7 +38,7 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 
 [Deliverable 5: Architecture & Design](https://docs.google.com/document/d/1yZmFIIednVF_sXYKNhAR-zPV7GZakc5nlayQExRxHrQ/edit?usp=sharing)
 
-[Deliverable 5: Test Plan](https://docs.google.com/document/d/1EkLtpCsegtmWOWHfVvdVkLXhDJGA6MkCmuEpdQoiMjg/edit?usp=sharing)
+[Deliverable 6: Test Plan](https://docs.google.com/document/d/1EkLtpCsegtmWOWHfVvdVkLXhDJGA6MkCmuEpdQoiMjg/edit?usp=sharing)
 
 # Group Members:
 * Kurumi Asano
