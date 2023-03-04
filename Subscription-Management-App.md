@@ -27,6 +27,8 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 
 [Status Report #4 feb-25-2023](https://docs.google.com/spreadsheets/d/1yarx0wseMDNq7r5PvfuoINcFqubY_y43J7_Zn87O5vg/edit?usp=sharing)
 
+[Status Report #5 mar-03-2023](https://docs.google.com/spreadsheets/d/1tLdG18dorSNAwr3CSDB9kEnMYcM60C4SwXYQWtH_6vU/edit?usp=sharing)
+
 # Deliverables:
 [Deliverable 3: Project Requirements](https://docs.google.com/document/d/1rmLuLocsQ9oJi525nsQ60r_Kzgucpfa8SYg19NFxkqI/edit)
 
@@ -35,6 +37,8 @@ Build a app to manage subscriptions to services, track spending, and notify you 
 [Deliverable 4: Gantt Chart](https://docs.google.com/spreadsheets/d/1PkjQpuUDhuAiQBIh7_uCJMXO9hlhIhzOsN-pyGYC0eU/edit#gid=1655834755)
 
 [Deliverable 5: Architecture & Design](https://docs.google.com/document/d/1yZmFIIednVF_sXYKNhAR-zPV7GZakc5nlayQExRxHrQ/edit?usp=sharing)
+
+[Deliverable 5: Test Plan](https://docs.google.com/document/d/1EkLtpCsegtmWOWHfVvdVkLXhDJGA6MkCmuEpdQoiMjg/edit?usp=sharing)
 
 # Group Members:
 * Kurumi Asano
