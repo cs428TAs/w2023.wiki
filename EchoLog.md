@@ -32,4 +32,5 @@ Our [Gantt chart] is directly tied to our Trello Board. Go to the board and clic
 * [StatusReport02](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EfJOPrc6zJVPrf-PqgK8rFwBTR-Tk5K0PhfXzkglu6fnOg?e=1aCwct)
 * [StatusReport03](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/EQUlCPkaY3VMp0oUa-ycKuIBR_secCzHrHmRGWRpSlhyyw?e=YjBvjy)
 * [StatusReport04](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/Ed3dm79dSxJCjnif7rOdohkBSYxnlg44fFllCzR9B2P4oA?e=xX8c28)
+* [StatueReport05](https://byu-my.sharepoint.com/:x:/g/personal/ogden9_byu_edu/ESgHP8WZR2BGrXdqNHNHqM4BMzNFCrgmtrVR5tjtuvkfzw?e=tHsF8J)
 
