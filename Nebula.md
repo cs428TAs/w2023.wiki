@@ -19,8 +19,7 @@ Nebula is a visionary project that aims to solve the persistent problem of selli
 * <a href="https://github.com/cs428TAs/w2023/files/10775306/PERT.chart.pdf" target="_blank">PERT Chart</a>
 * <a href="https://github.com/cs428TAs/w2023/files/10775309/GANTTChart.xlsx" target="_blank">GANTT Chart</a>
 * <a href="https://github.com/cs428TAs/w2023/files/10830287/Architecture.and.Design.pdf" target="_blank">Architecture and Design</a>
-
-
+* <a href="https://github.com/cs428TAs/w2023/files/10889592/Test.Plan.for.Nebula.pdf" target="_blank">Test Plan</a>
 
 
 
