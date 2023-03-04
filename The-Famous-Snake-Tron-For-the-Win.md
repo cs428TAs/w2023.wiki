@@ -71,6 +71,9 @@ https://media.discordapp.net/attachments/1071145980134694932/1074923980743516170
 
 https://media.discordapp.net/attachments/1071145980134694932/1074855616360747028/image.png?width=1410&height=802
 
+## Test Plan
+https://docs.google.com/document/d/1_FgIa0YKDdfWg3q8QDsmFrtS5r-4xSwjgWnsw9HfxvU/edit?usp=sharing
+
 ## Status Reports
 #### Status Report Week 1
 ![image](https://user-images.githubusercontent.com/60210286/216808678-a913609d-93c9-4a6a-bcf3-04d6bb940b14.png)
