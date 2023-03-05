@@ -65,3 +65,7 @@ Drew Bonnett
 # Status Reports
 
 All status reports [found here](https://docs.google.com/spreadsheets/d/1xm6vrNCZvvOH6orKyEjeW9V3tTVTbo6A7lEnitXIPeQ/edit?usp=sharing).
+
+# Test plan
+
+[Found here](https://github.com/HangNailInc/hangnail/blob/deliverable-6/for_school/test-plan.md)
