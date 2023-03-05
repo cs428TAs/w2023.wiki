@@ -68,4 +68,4 @@ All status reports [found here](https://docs.google.com/spreadsheets/d/1xm6vrNCZ
 
 # Test plan
 
-[Found here](https://github.com/HangNailInc/hangnail/blob/deliverable-6/for_school/test-plan.md)
+[Test plan](https://github.com/HangNailInc/hangnail/blob/deliverable-6/for_school/test-plan.md)
