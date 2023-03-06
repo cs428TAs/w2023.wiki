@@ -30,6 +30,7 @@ As this has been done to death, documentation for the NES is very plentiful.
 - [PERT Chart](https://drive.google.com/file/d/1zxT65d9MiPaC1PnQvsr5o7Ux66FBWmNL/view?usp=share_link)
 - [Gantt Chart](https://drive.google.com/file/d/1qh8im2stJEugzFQPf9ZiDdqd7fyUHf-S/view?usp=share_link)
 - [Architecture and Design Document](https://docs.google.com/document/d/1AcekUm5w54v8Yck6m6VNviQgeEY7mYLrgksJJmyuAAw/edit?usp=sharing)
+- [Test Plan](https://docs.google.com/document/d/1Qx8tzLzRq7-gU1-nO0IiQi3LQ2ugL1tOTzOjWcpyl5w/edit?usp=sharing)
 
 ## Org Chart
 ![NESOrgChart](https://user-images.githubusercontent.com/70494797/216732287-b8248b09-2edd-4a6f-bc0b-6b3dca0dfb67.jpeg)
