@@ -79,4 +79,4 @@ Status Report 05
 ![image](https://user-images.githubusercontent.com/89810715/222940641-8852e12d-d1ea-4c23-80f7-aa6b54b9e5b2.png)
 
 Status Report 06
-![image](https://user-images.githubusercontent.com/89810715/224523799-d047b8af-09b8-4a84-82f6-18e0d8af4624.png)
+![image](https://user-images.githubusercontent.com/89810715/224523812-11b4e18e-8c0c-49de-be8d-2e737b052b23.png)
