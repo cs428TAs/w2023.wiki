@@ -82,5 +82,5 @@ Status Report 06
 ![image](https://user-images.githubusercontent.com/89810715/224523812-11b4e18e-8c0c-49de-be8d-2e737b052b23.png)
 
 Status Report 07
-<img width="680" alt="Screenshot 2023-03-18 153538" src="https://user-images.githubusercontent.com/61990362/226141403-a9e80755-44b7-4b60-9ad9-1cd6e22ffd39.png">
+![image](https://user-images.githubusercontent.com/61990362/226141403-a9e80755-44b7-4b60-9ad9-1cd6e22ffd39.png)
 
