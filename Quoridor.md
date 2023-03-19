@@ -129,15 +129,14 @@
 
 ![image](https://user-images.githubusercontent.com/77412657/220990941-99c21733-83db-4e65-946b-d452c3f0e236.png)
 
-[CS428.weekly.status.3-18-2023.xlsx](https://github.com/cs428TAs/w2023/files/11009919/CS428.weekly.status.3-18-2023.xlsx)
-
-
 ## [3/4/2023](https://github.com/cs428TAs/w2023/files/10854747/CS428.weekly.status.3-04-2023.xlsx)
 ![image](https://user-images.githubusercontent.com/77412657/221978986-da147006-6c01-4ed8-aca7-77f0241f83d1.png)
 
 ## [3/11/2023](https://github.com/cs428TAs/w2023/files/10933292/CS428.weekly.status.3-11-2023.xlsx)
 ![image](https://user-images.githubusercontent.com/77412657/224073217-8b959ec3-4fec-401a-9adb-1b954a5378c8.png)
 
+## [3/18/2023](https://github.com/cs428TAs/w2023/files/11009919/CS428.weekly.status.3-18-2023.xlsx)
+![image](https://user-images.githubusercontent.com/5234786/226147095-90f2c625-bd3a-4f3a-9311-7d0bfac810b7.png)
 
 # Project Overview
 
