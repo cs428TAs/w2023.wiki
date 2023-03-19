@@ -67,6 +67,7 @@ Responsible for overseeing the development environment & smooth deployment.
 
 [Satus report 6.xlsx](https://github.com/cs428TAs/w2023/files/10949555/Satus.report.6.xlsx)
 
+[Satus report 7.xlsx](https://github.com/cs428TAs/w2023/files/11009949/Satus.report.7.xlsx)
 
 
 ## Tech Stack
