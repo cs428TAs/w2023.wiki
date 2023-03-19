@@ -36,6 +36,8 @@ Proposed by: Dallin Bowie
 
 [StatusReport06](https://docs.google.com/spreadsheets/d/182zjMI4fXVsl0eCwdqHeqcGio0JUEcn8VjgmdIieYvE/edit?usp=sharing)
 
+[StatusReport07](https://docs.google.com/spreadsheets/d/1JmPt0kCM0tRpJiV9D6m9BOfOtxqcVZdalLLwTlXsWvE/edit?usp=sharing)
+
 ## Requirements
 [Link to Google doc](https://docs.google.com/document/d/1qh_Z-gb9oVGyNqa2Y-JWFi96G-mTPZzXZMl5F_xanNY/edit?usp=sharing)
 
