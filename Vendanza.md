@@ -82,7 +82,11 @@ Frontend Design docs: https://www.figma.com/file/apb6OihDfcm0FM1dUxLL3z/Vendanza
 
 #6: [Status Report #5 - Status Report (1).pdf](https://github.com/cs428TAs/w2023/files/11009402/Status.Report.5.-.Status.Report.1.pdf)
 
-#7: https://docs.google.com/spreadsheets/d/1urWtR8EJ6k1iqPkZkYJabqymJfTrHLEY5E0WjQ3UYEA/edit?usp=sharing
+#7: [Status Report #7 - Status Report.pdf](https://github.com/cs428TAs/w2023/files/11070196/Status.Report.7.-.Status.Report.pdf)
+
+#8: https://docs.google.com/spreadsheets/d/1urWtR8EJ6k1iqPkZkYJabqymJfTrHLEY5E0WjQ3UYEA/edit?usp=sharing
+
+
 
 
 
