@@ -10,6 +10,7 @@ Jacob Christensen, Emma Harrington, Drew Moss, Adam Ryan, Eric Spencer, Marcus T
 - [Schemer Status Report 3.4.23.xlsx](https://github.com/cs428TAs/w2023/files/10890640/Schemer.Status.Report.3.4.23.xlsx)
 - [Schemer Status Report 3.11.23.xlsx](https://github.com/cs428TAs/w2023/files/10949986/Schemer.Status.Report.3.11.23.xlsx)
 - [Schemer.Status.Report.3.18.23.xlsx](https://github.com/cs428TAs/w2023/files/11010321/Schemer.Status.Report.3.18.23.xlsx)
+- [Schemer.Status.Report.3.25.23.xlsx](https://github.com/cs428TAs/w2023/blob/main/Schemer.Status.Report.3.25.23.xlsx)
 
 
 
