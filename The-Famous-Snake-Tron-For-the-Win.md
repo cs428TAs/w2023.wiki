@@ -96,3 +96,5 @@ https://docs.google.com/document/d/1_FgIa0YKDdfWg3q8QDsmFrtS5r-4xSwjgWnsw9HfxvU/
 #### Status Report Week 7
 ![image](https://user-images.githubusercontent.com/60210286/226252151-f7486908-ea92-48af-9382-c4019fa9e8f7.png)
 
+#### Status Report Week 7
+![image](https://user-images.githubusercontent.com/60210286/227750954-ed609829-398e-4c74-83e3-2c624894566e.png)
