@@ -32,6 +32,8 @@
 
 [#8: 3/25/2023](#3252023)
 
+[#9: 4/1/2023](#412023)
+
 ## [Project Overview](#Project-Overview-1)
 
 [How To Play](#How-To-Play)
@@ -144,6 +146,9 @@
 
 ## [3/25/2023](https://github.com/cs428TAs/w2023/files/11052895/CS428.weekly.status.3-25-2023.xlsx)
 ![CS428 weekly status 3-25-2023](https://user-images.githubusercontent.com/77412657/227259322-3639073e-d09c-4b28-9b25-a1f25b50ebfa.png)
+
+## [4/1/2023](https://github.com/cs428TAs/w2023/files/11091448/CS428.weekly.status.4-1-2023.xlsx)
+![CS428 weekly status 4-1-2023-1](https://user-images.githubusercontent.com/77412657/228297247-4c784ec6-fa33-44a9-a048-46e92f906b34.png)
 
 
 # Project Overview
