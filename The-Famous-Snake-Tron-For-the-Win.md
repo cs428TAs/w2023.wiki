@@ -98,3 +98,6 @@ https://docs.google.com/document/d/1_FgIa0YKDdfWg3q8QDsmFrtS5r-4xSwjgWnsw9HfxvU/
 
 #### Status Report Week 8
 ![image](https://user-images.githubusercontent.com/60210286/227750954-ed609829-398e-4c74-83e3-2c624894566e.png)
+
+#### Status Report Week 9
+![image](https://user-images.githubusercontent.com/60210286/229601977-2597ae24-c938-4318-80ce-56d366280db5.png)
