@@ -26,6 +26,7 @@ As this has been done to death, documentation for the NES is very plentiful.
 - [Status Report #6 (March 11)](https://docs.google.com/spreadsheets/d/10SEjCjKmFADro4TafX-Cs71iag5f3x5h/edit?usp=sharing&ouid=108559795662803254666&rtpof=true&sd=true)
 - [Status Report #7 (March 18)](https://docs.google.com/spreadsheets/d/12jNRo0vUJhrLCtYx-Cp3GVuoy5eQnj9_/edit?usp=sharing&ouid=108559795662803254666&rtpof=true&sd=true)
 - [Status Report #8 (March 25)](https://docs.google.com/spreadsheets/d/1oCOyVSoaOy6IIFQ0N59gAsq7IAWyOhfb/edit?usp=sharing&ouid=108559795662803254666&rtpof=true&sd=true)
+- [Status Report #9 (April 1)](https://docs.google.com/spreadsheets/d/1KOl7L2LcLvWeqduLtsEsk4eO68WGsmZj/edit?usp=sharing&ouid=108559795662803254666&rtpof=true&sd=true)
 
 ## Deliverables 📎
 
